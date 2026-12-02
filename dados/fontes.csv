@@ -1,0 +1,499 @@
+id;nome;preco;potenciaW;eficiencia;modular
+PSU0001;MSI MAG A750GL PCIE5;109.99;750;80 Plus Gold;total
+PSU0002;MSI MAG A850GL PCIE5;121.99;850;80 Plus Gold;total
+PSU0003;MSI MAG A650BN;74.98;650;80 Plus Bronze;nao
+PSU0004;Corsair RM1000e (2023);179.99;1000;80 Plus Gold;total
+PSU0005;Corsair RM750e (2025);99.99;750;sem selo 80 Plus;total
+PSU0006;Corsair RM850e (2025);119.99;850;sem selo 80 Plus;total
+PSU0007;MSI MAG A550BN;54.99;550;80 Plus Bronze;nao
+PSU0008;Corsair RM850x (2024);144.99;850;sem selo 80 Plus;total
+PSU0009;MSI MAG A650GL;129.94;650;80 Plus Gold;total
+PSU0010;Cooler Master MWE Gold 850 - V2;89.99;850;80 Plus Gold;total
+PSU0011;Thermaltake Smart;39.95;500;80 Plus;nao
+PSU0012;Montech CENTURY II;89.9;850;80 Plus Gold;total
+PSU0013;Corsair RM1000x (2024);209.95;1000;sem selo 80 Plus;total
+PSU0014;Corsair CX (2023);69.98;650;80 Plus Bronze;nao
+PSU0015;Asus ROG THOR 1600T Gaming;986.98;1600;80 Plus Titanium;total
+PSU0016;be quiet! Pure Power 12 M;124.9;850;80 Plus Gold;total
+PSU0017;MSI MAG A850GL PCIE5;132.99;850;80 Plus Gold;total
+PSU0018;Corsair RM850;124.99;850;80 Plus Gold;total
+PSU0019;Thermaltake Smart;44.99;600;80 Plus;nao
+PSU0020;Corsair RM1000e (2025);159.99;1000;sem selo 80 Plus;total
+PSU0021;Corsair RM650e (2025);104.99;650;sem selo 80 Plus;total
+PSU0022;be quiet! Pure Power 12 M;98.9;750;80 Plus Gold;total
+PSU0023;Thermaltake Toughpower GX2;69.98;600;80 Plus Gold;nao
+PSU0024;Lian Li EDGE;182.28;1000;80 Plus Platinum;total
+PSU0025;Apevia Galaxy;54.99;650;80 Plus Gold;semi
+PSU0026;Thermaltake Toughpower GF1 (2024);103.99;850;80 Plus Gold;total
+PSU0027;MSI MAG A750BN PCIE5;74.98;750;80 Plus Bronze;nao
+PSU0028;Corsair AX1600i;609.99;1600;80 Plus Titanium;total
+PSU0029;Corsair CX (2023);64.98;550;80 Plus Bronze;nao
+PSU0030;be quiet! Dark Power 13;267.36;1000;80 Plus Titanium;total
+PSU0031;Corsair RM750e (2025);109.99;750;sem selo 80 Plus;total
+PSU0032;Corsair HX1500i (2023);258.99;1500;80 Plus Platinum;total
+PSU0033;Corsair CX650M (2021);74.98;650;80 Plus Bronze;semi
+PSU0034;Corsair RM750x (2024);119.99;750;sem selo 80 Plus;total
+PSU0035;SAMA GT;69.99;650;80 Plus Gold;total
+PSU0036;Asus ROG STRIX 1200P Gaming;254.99;1200;80 Plus Platinum;total
+PSU0037;Corsair RM750;119.95;750;80 Plus Gold;total
+PSU0038;Montech CENTURY II;109.9;1050;80 Plus Gold;total
+PSU0039;Corsair RM850e (2023);189.99;850;80 Plus Gold;total
+PSU0040;Corsair HX1200i;219.99;1200;80 Plus Platinum;total
+PSU0041;Corsair RM850x (2021);198.98;850;80 Plus Gold;total
+PSU0042;Corsair RM1000e (2025);199.99;1000;sem selo 80 Plus;total
+PSU0043;Gigabyte P650G;69.99;650;80 Plus Gold;nao
+PSU0044;Apevia Prestige;51.99;600;80 Plus Gold;nao
+PSU0045;Thermaltake Smart;54.99;700;80 Plus;nao
+PSU0046;Lian Li EDGE;159.99;1000;80 Plus Platinum;total
+PSU0047;be quiet! Pure Power 12 M;139.9;1000;80 Plus Gold;total
+PSU0048;Asus TUF Gaming 1000G;166.92;1000;80 Plus Gold;total
+PSU0049;NZXT C850 (2024);124.99;850;80 Plus Gold;total
+PSU0050;Segotep GN;59.99;650;80 Plus Gold;nao
+PSU0051;Lian Li EDGE;227.44;1300;80 Plus Platinum;total
+PSU0052;Corsair RM750x SHIFT;154.99;750;80 Plus Gold;total
+PSU0053;Corsair CX (2023);89.99;750;80 Plus Bronze;nao
+PSU0054;Gigabyte UD850GM;100;850;80 Plus Gold;total
+PSU0055;SeaSonic Focus GX V4 ATX 3 (2024);159.99;850;80 Plus Gold;total
+PSU0056;Corsair CX750M (2021);99.99;750;80 Plus Bronze;semi
+PSU0057;Lian Li EDGE GOLD;120.99;850;80 Plus Gold;total
+PSU0058;Apevia CAPTAIN;31.99;550;sem selo 80 Plus;nao
+PSU0059;SAMA GT;64.99;650;80 Plus Gold;total
+PSU0060;MSI A1000G PCIE5;191;1000;80 Plus Gold;total
+PSU0061;Silverstone HELA;540.99;2050;sem selo 80 Plus;total
+PSU0062;MSI MPG A850G PCIE5;164.99;850;80 Plus Gold;total
+PSU0063;Lian Li EDGE;205.99;1300;80 Plus Platinum;total
+PSU0064;Asus TUF Gaming 850G;133.96;850;80 Plus Gold;total
+PSU0065;Cooler Master MWE GOLD 750 V2 FULL MODULAR;103.99;750;80 Plus Gold;total
+PSU0066;be quiet! Dark Power Pro 13;449.9;1600;80 Plus Titanium;total
+PSU0067;MSI MAG A650BE;69.98;650;80 Plus Bronze;semi
+PSU0068;Corsair RM850e (2025);129.99;850;sem selo 80 Plus;total
+PSU0069;SeaSonic Focus GX V4 ATX 3 (2024);129.9;750;80 Plus Gold;total
+PSU0070;Lian Li EDGE GOLD;109.99;850;80 Plus Gold;total
+PSU0071;Apevia Galaxy;69.98;850;80 Plus Gold;semi
+PSU0072;SAMA GT;74.99;750;80 Plus Gold;total
+PSU0073;MSI MAG A1000GL PCIE5;179.69;1000;80 Plus Gold;total
+PSU0074;EVGA 400 N1;46.25;400;sem selo 80 Plus;nao
+PSU0075;Vetroo 50315153244479;89.99;850;80 Plus Gold;total
+PSU0076;Thermaltake Toughpower GF A3 Snow;129.99;850;80 Plus Gold;total
+PSU0077;Corsair HX1500i (2025);348.99;1500;80 Plus Platinum;total
+PSU0078;NZXT C1000 (2024);164.99;1000;80 Plus Gold;total
+PSU0079;SeaSonic Focus GX V4 ATX 3 (2024);186.98;1000;80 Plus Gold;total
+PSU0080;Vetroo 50315153277247;89.99;850;80 Plus Gold;total
+PSU0081;NZXT C1200 (2024);199.99;1200;80 Plus Gold;total
+PSU0082;Thermaltake Smart BM3;69.98;650;80 Plus Bronze;semi
+PSU0083;be quiet! Power Zone 2;163.41;850;80 Plus Platinum;total
+PSU0084;be quiet! Pure Power 12 M;94.9;650;80 Plus Gold;total
+PSU0085;be quiet! Pure Power 11;136.76;400;80 Plus Gold;nao
+PSU0086;ASRock Challenger CL-750G;69.99;750;80 Plus Gold;nao
+PSU0087;Asus ROG Strix;229.99;1000;80 Plus Platinum;total
+PSU0088;SeaSonic PRIME TX-1600 ATX 3.1;550.99;1600;80 Plus Titanium;total
+PSU0089;MSI MEG Ai1300P PCIE5;386.99;1300;80 Plus Platinum;total
+PSU0090;EVGA SuperNOVA 1000 P5;175.41;1000;80 Plus Platinum;total
+PSU0091;be quiet! Straight Power 12;199.9;1000;80 Plus Platinum;total
+PSU0092;Montech APX;49.8;650;80 Plus;nao
+PSU0093;Apevia Prestige;66.98;800;80 Plus Gold;nao
+PSU0094;EVGA 750 N1;69.98;750;sem selo 80 Plus;nao
+PSU0095;Corsair HX1000i (2023);259.99;1000;80 Plus Platinum;total
+PSU0096;Corsair RM1200x SHIFT;229.99;1200;80 Plus Gold;total
+PSU0097;Cooler Master MWE Gold 750 V3;99.99;750;80 Plus Gold;total
+PSU0098;Super Flower Leadex Titanium;849.99;2800;80 Plus Titanium;total
+PSU0099;EVGA SuperNOVA 850 GT;129.98;850;80 Plus Gold;total
+PSU0100;Corsair HX1200i (2025);344.99;1200;80 Plus Platinum;total
+PSU0101;Cooler Master MWE Gold 850 V3;107.5;850;80 Plus Gold;total
+PSU0102;Asus TUF Gaming 750G;126.49;750;80 Plus Gold;total
+PSU0103;EVGA 500 W1;72;500;80 Plus;nao
+PSU0104;MSI MEG Ai-T PCIE5;687.99;1600;80 Plus Titanium;total
+PSU0105;EVGA 1000 GQ;128.94;1000;80 Plus Gold;semi
+PSU0106;Thermaltake Smart BM3;79.98;750;80 Plus Bronze;semi
+PSU0107;Montech CENTURY II;129.9;1200;80 Plus Gold;total
+PSU0108;Thermaltake Toughpower GF A3 Snow;169.99;1050;80 Plus Gold;total
+PSU0109;Corsair RM1200e;199.99;1200;80 Plus Gold;total
+PSU0110;be quiet! Straight Power 12;226.21;1200;80 Plus Platinum;total
+PSU0111;Corsair RM750x (2018);183.88;750;80 Plus Gold;total
+PSU0112;Apevia Premier;54.99;650;80 Plus Gold;semi
+PSU0113;Corsair RM1000x SHIFT;199.99;1000;80 Plus Gold;total
+PSU0114;SeaSonic PRIME TX-1600 Noctua Edition;654;1600;80 Plus Titanium;total
+PSU0115;Asus Prime AP-750G;119.99;750;80 Plus Gold;total
+PSU0116;Corsair RM850x SHIFT;179.99;850;80 Plus Gold;total
+PSU0117;be quiet! Pure Power 12 M;169.9;1200;80 Plus Gold;total
+PSU0118;Thermaltake Toughpower GF1 (2024);99.99;750;80 Plus Gold;total
+PSU0119;Corsair RM1000x;248.97;1000;80 Plus Gold;total
+PSU0120;ASRock Steel Legend SL-750G;89.99;750;80 Plus Gold;total
+PSU0121;Corsair RM850x SHIFT;169.99;850;80 Plus Gold;total
+PSU0122;Segotep GM;94.99;850;80 Plus Gold;total
+PSU0123;CoolMax V-400;24.99;400;sem selo 80 Plus;nao
+PSU0124;Gigabyte AORUS ELITE P850;164.99;850;80 Plus Platinum;total
+PSU0125;Asus Prime AP-850G;139.99;850;80 Plus Gold;total
+PSU0126;MSI MPG A1000GS PCIE5;149.99;1000;80 Plus Gold;total
+PSU0127;EVGA SuperNOVA 750 GT;115.98;750;80 Plus Gold;total
+PSU0128;MSI MAG A1250GL PCIE5;209.99;1250;80 Plus Gold;total
+PSU0129;be quiet! Dark Power Pro 13;399.9;1300;80 Plus Titanium;total
+PSU0130;Gigabyte UD-GM PG5;146.72;750;80 Plus Gold;total
+PSU0131;SeaSonic VERTEX GX-1000;199.99;1000;80 Plus Gold;total
+PSU0132;Corsair RM650 (2019);229.99;650;80 Plus Gold;total
+PSU0133;CoolMax I-500;26.14;500;sem selo 80 Plus;nao
+PSU0134;Montech APX;54.9;750;80 Plus;nao
+PSU0135;SeaSonic CORE GX ATX 3 (2024);99.98;650;80 Plus Gold;total
+PSU0136;SeaSonic VERTEX PX-1200;319.99;1200;80 Plus Platinum;total
+PSU0137;Thermaltake Toughpower GF A3 - TT Premium Edition;136.72;1050;80 Plus Gold;total
+PSU0138;Lian Li EDGE GOLD;475.18;1000;80 Plus Gold;total
+PSU0139;EVGA 700 BR;94.46;700;80 Plus Bronze;nao
+PSU0140;Corsair RM1000x SHIFT;214.99;1000;80 Plus Gold;total
+PSU0141;Apevia Galaxy;79.98;1000;80 Plus Gold;semi
+PSU0142;be quiet! Pure Power 13 M;134.9;850;80 Plus Gold;total
+PSU0143;Rosewill CMG850;79.99;850;80 Plus Gold;total
+PSU0144;EVGA 750 GQ;123.03;750;80 Plus Gold;semi
+PSU0145;MSI MPG A850GS PCIE5;129.99;850;80 Plus Gold;total
+PSU0146;be quiet! Power Zone 2;194.99;1000;80 Plus Platinum;total
+PSU0147;be quiet! Power Zone 2;129.9;750;80 Plus Platinum;total
+PSU0148;be quiet! Dark Power 13;239.9;850;80 Plus Titanium;total
+PSU0149;ASRock Taichi TC-1650T;518.99;1650;80 Plus Titanium;total
+PSU0150;be quiet! Straight Power 12;237.56;1500;80 Plus Platinum;total
+PSU0151;SeaSonic FOCUS GX;175.26;750;80 Plus Gold;total
+PSU0152;ADATA XPG CYBERCORE;129.99;1000;80 Plus Platinum;total
+PSU0153;ASRock Steel Legend SL-850G;99.99;850;80 Plus Gold;total
+PSU0154;Apevia ATX-ES700-RGB;48.99;700;sem selo 80 Plus;semi
+PSU0155;ADATA XPG PYLON;81.93;650;80 Plus Bronze;nao
+PSU0156;Corsair RM850;115.98;850;80 Plus Gold;total
+PSU0157;Corsair RM1200x SHIFT;269.99;1200;80 Plus Gold;total
+PSU0158;be quiet! Pure Power 12;139.9;1000;80 Plus Gold;nao
+PSU0159;Corsair RM850x (2018);209.5;850;80 Plus Gold;total
+PSU0160;SeaSonic VERTEX GX-1200;247.99;1200;80 Plus Gold;total
+PSU0161;MSI MAG A750BE;79.98;750;80 Plus Bronze;semi
+PSU0162;MSI MAG A750GL PCIE5 II;115;750;80 Plus Gold;total
+PSU0163;EVGA 850 GQ;84.99;850;80 Plus Gold;semi
+PSU0164;Lian Li EDGE GOLD;481.17;1000;80 Plus Gold;total
+PSU0165;Asus TUF Gaming 1000G;194.99;1000;80 Plus Gold;total
+PSU0166;Thermaltake Toughpower GX3;91.99;850;80 Plus Gold;nao
+PSU0167;Asus ROG THOR P2 Gaming;359.99;1000;80 Plus Platinum;total
+PSU0168;Thermaltake Toughpower GF3 TT Premium;185.99;1200;80 Plus Gold;total
+PSU0169;Thermaltake Toughpower GF A3 - TT Premium Edition;100.09;850;80 Plus Gold;total
+PSU0170;Corsair CX650 (2017);147.24;650;80 Plus Bronze;nao
+PSU0171;Asus TUF Gaming 1200G;217.99;1200;80 Plus Gold;total
+PSU0172;Silverstone DA850R-GMA;173.99;850;80 Plus Gold;total
+PSU0173;Corsair RM750e (2022);175;750;80 Plus Gold;total
+PSU0174;Corsair HX1200 Platinum;405;1200;80 Plus Platinum;total
+PSU0175;be quiet! Pure Power 13 M;109.9;750;80 Plus Gold;total
+PSU0176;SeaSonic FOCUS Plus 650 Gold;150.8;650;80 Plus Gold;total
+PSU0177;Gigabyte UD750GM-A;89.99;750;80 Plus Gold;total
+PSU0178;be quiet! Pure Power 12;107.98;750;80 Plus Gold;nao
+PSU0179;ADATA XPG PYLON;102.51;550;80 Plus Bronze;nao
+PSU0180;NZXT C1200;259.99;1200;80 Plus Gold;total
+PSU0181;Lian Li EDGE GOLD;539.37;1200;80 Plus Gold;total
+PSU0182;MSI MAG A850GL PCIE5 II;129.99;850;80 Plus Gold;total
+PSU0183;EVGA 650 N1;64.98;650;sem selo 80 Plus;nao
+PSU0184;Corsair HX1000 Platinum;405;1000;80 Plus Platinum;total
+PSU0185;Lian Li EDGE GOLD;534.05;1200;80 Plus Gold;total
+PSU0186;SeaSonic Focus GX V4 ATX 3 (2024);207.99;1000;80 Plus Gold;total
+PSU0187;Vetroo GV1000;129.99;1000;80 Plus Gold;total
+PSU0188;Asus ROG Strix;169.99;850;80 Plus Gold;total
+PSU0189;EVGA SuperNOVA 1300 G+;239.99;1300;80 Plus Gold;total
+PSU0190;Montech APX;54.99;550;80 Plus;nao
+PSU0191;EVGA 650 GQ;146.03;650;80 Plus Gold;semi
+PSU0192;be quiet! Straight Power 12;169.9;850;80 Plus Platinum;total
+PSU0193;be quiet! Pure Power 13 M;159.9;1000;80 Plus Gold;total
+PSU0194;Gigabyte UD1000GM PG5 (rev. 2.0);147.97;1000;80 Plus Gold;total
+PSU0195;be quiet! Pure Power 12;163.81;650;80 Plus Gold;nao
+PSU0196;NZXT C1500;369.99;1500;80 Plus Platinum;total
+PSU0197;SeaSonic VERTEX PX-1000;269.99;1000;80 Plus Platinum;total
+PSU0198;FSP Group Hydro Ti PRO,Gen 5;269.99;1000;80 Plus Titanium;total
+PSU0199;Thermaltake Toughpower GF3 Snow;185.99;1200;80 Plus Gold;total
+PSU0200;Thermaltake Smart BM3;99.99;850;80 Plus Bronze;semi
+PSU0201;Asus ROG Strix;122.5;750;80 Plus Gold;total
+PSU0202;SeaSonic S12III;88;650;80 Plus Bronze;nao
+PSU0203;SeaSonic Focus GX V4 ATX 3 (2024);168.99;850;80 Plus Gold;total
+PSU0204;EVGA SuperNOVA 650 G3;182.49;650;80 Plus Gold;total
+PSU0205;Vetroo GV1000;129.99;1000;80 Plus Gold;total
+PSU0206;Asus ROG-STRIX-850G;179.6;850;80 Plus Gold;total
+PSU0207;Corsair RM750x;188.86;750;80 Plus Gold;total
+PSU0208;be quiet! Dark Power 13;211.14;750;80 Plus Titanium;total
+PSU0209;Cooler Master V Platinum V2;309.99;1600;80 Plus Platinum;total
+PSU0210;Thermaltake Smart BX1 650;63.43;650;80 Plus Bronze;nao
+PSU0211;EVGA SuperNOVA 1600 T2;699.99;1600;80 Plus Titanium;total
+PSU0212;SeaSonic CORE GX ATX 3 (2024);111.91;850;80 Plus Gold;total
+PSU0213;SAMA GT;74.99;750;80 Plus Gold;total
+PSU0214;Corsair RM850x;201.88;850;80 Plus Gold;total
+PSU0215;EVGA 500 BR;165;500;80 Plus Bronze;nao
+PSU0216;Super Flower Leadex III Gold UP;129.99;850;80 Plus Gold;total
+PSU0217;SAMA GT;79.99;850;80 Plus Gold;total
+PSU0218;MSI MPG A1250GS PCIE5;229.99;1250;80 Plus Gold;total
+PSU0219;Lian Li EDGE GOLD;99.99;750;80 Plus Gold;total
+PSU0220;SAMA GT;79.99;850;80 Plus Gold;total
+PSU0221;be quiet! Pure Power 12;119.9;850;80 Plus Gold;nao
+PSU0222;Super Flower LEADEX VII Platinum PRO;199.99;1000;80 Plus Platinum;total
+PSU0223;NZXT C1200 (2024);196.99;1200;80 Plus Gold;total
+PSU0224;Asus ROG THOR P2 Gaming;209.12;850;80 Plus Platinum;total
+PSU0225;Asus ROG STRIX 1000G;290.95;1000;80 Plus Gold;total
+PSU0226;Corsair HX1000i;429.99;1000;80 Plus Platinum;total
+PSU0227;ASRock Steel Legend SL-1000G;129.99;1000;80 Plus Gold;total
+PSU0228;ASRock Phantom Gaming PG-850G;109.99;850;80 Plus Gold;total
+PSU0229;Rosewill CMG1000G5;99.99;1000;80 Plus Gold;total
+PSU0230;be quiet! Pure Power 9 CM;249.62;600;80 Plus Bronze;semi
+PSU0231;Gigabyte P850GM;174.9;850;80 Plus Gold;total
+PSU0232;Corsair RM750x SHIFT;139.99;750;80 Plus Gold;total
+PSU0233;Super Flower LEADEX VII XG;159.99;850;80 Plus Gold;total
+PSU0234;MSI MAG A850GN PCIE5;104.99;850;80 Plus Gold;nao
+PSU0235;Silverstone HELA 1200R;320.72;1200;80 Plus Platinum;total
+PSU0236;Super Flower LEADEX VII Platinum PRO;239.99;1200;80 Plus Platinum;total
+PSU0237;EVGA 700 GD;89;700;80 Plus Gold;nao
+PSU0238;Gigabyte AORUS ELITE P1000;221.13;1000;80 Plus Platinum;total
+PSU0239;EVGA SuperNOVA 1300 P+;209.43;1300;80 Plus Platinum;total
+PSU0240;Super Flower Leadex III Gold UP;159.99;1000;80 Plus Gold;total
+PSU0241;Vetroo GV1000;129.99;1000;80 Plus Gold;total
+PSU0242;be quiet! System Power 10;205;550;80 Plus Bronze;nao
+PSU0243;ASRock Steel Legend SL-850GW;134.99;850;80 Plus Gold;total
+PSU0244;MSI MPG A1000G;257.3;1000;80 Plus Gold;total
+PSU0245;Thermaltake TR2 S;70.61;600;80 Plus;nao
+PSU0246;Corsair RM850e (2022);200;850;80 Plus Gold;total
+PSU0247;SeaSonic VERTEX GX-850;149.99;850;80 Plus Gold;total
+PSU0248;SeaSonic Focus GX V4 ATX 3 (2024);114.74;750;80 Plus Gold;total
+PSU0249;FSP Group Hydro GE;84.99;650;80 Plus Gold;total
+PSU0250;Corsair RM1000e (2022);265;1000;80 Plus Gold;total
+PSU0251;Apevia ATX-PR850W PCIE5.0;74.98;850;80 Plus Gold;nao
+PSU0252;Gigabyte UD850GM-A PG5;119.99;850;80 Plus Gold;total
+PSU0253;GameMax GX Pro Rampage;159.99;1050;80 Plus Platinum;total
+PSU0254;SeaSonic FOCUS GX-750 ATX 3.0;154;750;80 Plus Gold;total
+PSU0255;ASRock Challenger CL-650B;62.99;650;80 Plus Bronze;nao
+PSU0256;Thermaltake Toughpower GF A3 - TT Premium Edition;159.99;1200;80 Plus Gold;total
+PSU0257;Thermaltake Toughpower GF3 TT Premium;167.99;1350;80 Plus Gold;total
+PSU0258;Super Flower LEADEX VII XG;229.99;1300;80 Plus Gold;total
+PSU0259;Asus ROG Strix Aura Edition;204.24;1000;80 Plus Gold;total
+PSU0260;SeaSonic FOCUS GX;150.41;650;80 Plus Gold;total
+PSU0261;Azza PSAZ-650W;59.99;650;80 Plus Bronze;nao
+PSU0262;Cooler Master V1300 Platinum;391.9;1300;80 Plus Platinum;total
+PSU0263;be quiet! Straight Power 12;172.99;750;80 Plus Platinum;total
+PSU0264;Thermaltake Toughpower GF A3 - TT Premium Edition;109.99;750;80 Plus Gold;total
+PSU0265;ASRock Phantom Gaming PG-1000G;149.99;1000;80 Plus Gold;total
+PSU0266;Corsair CX450M (2015);119.99;450;80 Plus Bronze;semi
+PSU0267;Razer Katana Chroma;119.99;850;80 Plus Platinum;total
+PSU0268;Azza PSAZ-750W;74.98;750;80 Plus Bronze;nao
+PSU0269;ASRock Steel Legend SL-650G;97.99;650;80 Plus Gold;total
+PSU0270;ENDORFY Vero L5;99.82;600;80 Plus Bronze;nao
+PSU0271;GAMDIAS KRATOS M1 B;64.98;750;80 Plus Bronze;nao
+PSU0272;Asus TUF Gaming B;84.99;550;80 Plus Bronze;nao
+PSU0273;EVGA 650 BQ;146.03;650;80 Plus Bronze;semi
+PSU0274;Corsair RM850x (2018);407;850;80 Plus Gold;total
+PSU0275;Super Flower Leadex III Gold UP;179.99;1300;80 Plus Gold;total
+PSU0276;Silverstone Zeus 1650R;557.45;1650;80 Plus Titanium;total
+PSU0277;be quiet! System Power 9 CM;204.42;400;80 Plus Bronze;semi
+PSU0278;Super Flower LEADEX VII Platinum PRO;239.99;1200;80 Plus Platinum;total
+PSU0279;GameMax RGB Pro;109.99;850;80 Plus Gold;total
+PSU0280;Silverstone Essential;74.25;550;80 Plus Gold;nao
+PSU0281;Fractal Design Ion Gold;226.04;850;80 Plus Gold;total
+PSU0282;Cooler Master MWE Bronze V2;179.34;750;80 Plus Bronze;nao
+PSU0283;Thermaltake Toughpower GF3 TT Premium;299.99;1650;80 Plus Gold;total
+PSU0284;ASRock Phantom Gaming PG-750G;99.99;750;80 Plus Gold;total
+PSU0285;ASRock Phantom Gaming PG-1300G;189.99;1300;80 Plus Gold;total
+PSU0286;be quiet! System Power 10;257.84;850;80 Plus Gold;nao
+PSU0287;Super Flower Leadex III Gold UP;119.99;750;80 Plus Gold;total
+PSU0288;ASRock Challenger CL-550B;57.99;550;80 Plus Bronze;nao
+PSU0289;Asus ROG Strix Aura Edition;139.99;750;80 Plus Gold;total
+PSU0290;EVGA SuperNOVA 650 P6;155.54;650;80 Plus Platinum;total
+PSU0291;ASRock Phantom Gaming PG-1600G;249.99;1600;80 Plus Gold;total
+PSU0292;EVGA 850 BQ;119;850;80 Plus Bronze;semi
+PSU0293;EVGA SuperNOVA 650 GA;229.99;650;80 Plus Gold;total
+PSU0294;Super Flower Zillion FG;109.99;850;80 Plus Gold;total
+PSU0295;Thermaltake Toughpower PF3-L;149.99;850;80 Plus Platinum;total
+PSU0296;ASRock Steel Legend SL-1000GW;159.99;1000;80 Plus Gold;total
+PSU0297;ADATA XPG CYBERCORE;169.99;1300;80 Plus Platinum;total
+PSU0298;Thermaltake Smart BX1 550;62.49;550;80 Plus Bronze;nao
+PSU0299;Corsair CXM;155;750;80 Plus Bronze;semi
+PSU0300;Asus ROG Strix;287.02;850;80 Plus Platinum;total
+PSU0301;MSI MPG A850GF;237.49;850;80 Plus Gold;total
+PSU0302;EVGA 750 BQ;168.73;750;80 Plus Bronze;semi
+PSU0303;SeaSonic PRIME PX-1600 ATX 3.0;469.99;1600;80 Plus Platinum;total
+PSU0304;Montech TITAN PLA;239;1200;80 Plus Platinum;total
+PSU0305;ASRock Challenger CL-750B;74.99;750;80 Plus Bronze;nao
+PSU0306;Thermaltake TR2 S;102.55;700;80 Plus;nao
+PSU0307;be quiet! System Power 9 700 CM;195.36;700;80 Plus Bronze;semi
+PSU0308;NZXT C550;89.98;550;80 Plus Bronze;semi
+PSU0309;EVGA SuperNOVA 1000 P2;499;1000;80 Plus Platinum;total
+PSU0310;NZXT C650 (2022);139.98;650;80 Plus Gold;total
+PSU0311;Corsair RM650;229.99;650;80 Plus Gold;total
+PSU0312;SeaSonic PRIME Fanless;365.28;700;80 Plus Titanium;total
+PSU0313;Corsair HX1500i (2022);478.99;1500;80 Plus Platinum;total
+PSU0314;Asus ROG Strix Aura Edition;209.99;1000;80 Plus Gold;total
+PSU0315;ASRock Challenger CL-850G;89.99;850;80 Plus Gold;nao
+PSU0316;Super Flower LEADEX VII XG;184.99;1000;80 Plus Gold;total
+PSU0317;be quiet! System Power 10;271;750;80 Plus Bronze;nao
+PSU0318;SeaSonic G12 GC;345.72;650;80 Plus Gold;nao
+PSU0319;EVGA 610 BP;122.38;610;80 Plus Bronze;nao
+PSU0320;RAIJINTEK AMPERE;115;850;80 Plus Platinum;total
+PSU0321;EVGA SuperNOVA 850 P2;399.99;850;80 Plus Platinum;total
+PSU0322;Asus ROG Strix Aura Edition;184.99;850;80 Plus Gold;total
+PSU0323;EVGA 650 B5;189.99;650;80 Plus Bronze;total
+PSU0324;EVGA SuperNOVA 1000 G5;237.42;1000;80 Plus Gold;total
+PSU0325;Thermaltake Toughpower GF2 ARGB;99.98;650;80 Plus Gold;total
+PSU0326;EVGA 600 B1;176.99;600;80 Plus Bronze;nao
+PSU0327;Thermaltake Toughpower PF3-L;219.99;1200;80 Plus Platinum;total
+PSU0328;Antec NE1000G M ATX3.0;179.99;1000;80 Plus Gold;total
+PSU0329;ASRock Taichi TC-1300T;449.99;1300;80 Plus Titanium;total
+PSU0330;Corsair HX1200i;449;1200;80 Plus Platinum;total
+PSU0331;SeaSonic PRIME Titanium;599;1000;80 Plus Titanium;total
+PSU0332;Thermaltake Smart RGB 230V;136;500;80 Plus;nao
+PSU0333;FSP Group Hydro PTM X PRO,Gen5;179.99;1000;80 Plus Platinum;total
+PSU0334;Super Flower LEADEX VII XG;189.99;1000;80 Plus Gold;total
+PSU0335;Super Flower LEADEX VII Platinum PRO;169.99;850;80 Plus Platinum;total
+PSU0336;GAMDIAS HELIOS P2-850G;89.99;850;80 Plus Gold;nao
+PSU0337;Montech TITAN PLA;189;850;80 Plus Platinum;total
+PSU0338;Thermaltake Toughpower GF1 PE;215.99;850;80 Plus Gold;total
+PSU0339;Silverstone Strider Titanium;389.99;1300;80 Plus Titanium;total
+PSU0340;ENDORFY Supremo FM5;179.19;750;80 Plus Gold;total
+PSU0341;SeaSonic G12 GM;292.64;850;80 Plus Gold;semi
+PSU0342;Rosewill CMG1200G5;129.99;1200;80 Plus Gold;total
+PSU0343;EVGA 850 B5;169;850;80 Plus Bronze;total
+PSU0344;EVGA SuperNOVA 1600 P+;459.33;1600;80 Plus Platinum;total
+PSU0345;Thermaltake Toughpower PF3-L;184.99;1050;80 Plus Platinum;total
+PSU0346;SeaSonic VERTEX PX-850;309.35;850;80 Plus Platinum;total
+PSU0347;Silverstone DA1000R;245.58;1000;80 Plus Gold;total
+PSU0348;Fractal Design Ion Gold;208.11;750;80 Plus Gold;total
+PSU0349;Enermax Revolution D.F. X;149.99;1350;80 Plus Gold;total
+PSU0350;FSP Group Hydro PTM X PRO,Gen5;209.99;1200;80 Plus Platinum;total
+PSU0351;SeaSonic Prime Fanless PX-500;255.07;500;80 Plus Platinum;total
+PSU0352;Corsair HX1000i (2022);260;1000;80 Plus Platinum;total
+PSU0353;SeaSonic VERTEX GX-750;149.99;750;80 Plus Gold;total
+PSU0354;Montech TITAN PLA;219.62;1000;80 Plus Platinum;total
+PSU0355;Azza PSAZ-550W;54.99;550;80 Plus Bronze;nao
+PSU0356;ENDORFY Vero L5;89.92;500;80 Plus Bronze;nao
+PSU0357;Cooler Master MWE White V2 230V;126.29;700;80 Plus;nao
+PSU0358;Silverstone HELA 850R;220.85;850;80 Plus Platinum;total
+PSU0359;NZXT C650;99.98;650;80 Plus Bronze;semi
+PSU0360;SeaSonic PRIME 1300 Gold;289.98;1300;80 Plus Gold;total
+PSU0361;Gigabyte UD1300GM PG5;219.99;1300;80 Plus Gold;total
+PSU0362;GameMax RGB;199.99;1300;80 Plus Platinum;total
+PSU0363;EVGA SuperNOVA 750 P2;449.99;750;80 Plus Platinum;total
+PSU0364;Silverstone Essential;68.2;550;80 Plus Bronze;nao
+PSU0365;EVGA SuperNOVA 1200 P3;363.17;1200;80 Plus Platinum;total
+PSU0366;Antec NE1000G M White ATX 3.0;283.18;1000;80 Plus Gold;total
+PSU0367;Montech TITAN PLA;139;750;80 Plus Platinum;total
+PSU0368;Enermax PlatiGemini;259.99;1200;80 Plus Platinum;total
+PSU0369;Thermaltake Smart RGB 230V;74.48;600;80 Plus;nao
+PSU0370;Cougar VTE;76.54;600;80 Plus Bronze;nao
+PSU0371;Antec GSK ATX3.1;173.07;750;80 Plus Gold;total
+PSU0372;EVGA SuperNOVA 1000 G3;399.99;1000;80 Plus Gold;total
+PSU0373;FSP Group Hydro PTM X PRO,Gen5;160.56;850;80 Plus Platinum;total
+PSU0374;Cooler Master V750 Gold V2;193.9;750;80 Plus Gold;total
+PSU0375;Inter-Tech Argus RGB II;106.57;500;80 Plus Bronze;nao
+PSU0376;Silverstone Strider;98.34;700;80 Plus Bronze;total
+PSU0377;Montech CENTURY G5;99.71;750;80 Plus Gold;total
+PSU0378;Antec VP;39.99;450;sem selo 80 Plus;nao
+PSU0379;Antec CSK;126.9;550;80 Plus Bronze;nao
+PSU0380;EVGA SuperNOVA 1600 P2;799.99;1600;80 Plus Platinum;total
+PSU0381;SeaSonic PRIME TX;673.36;1600;80 Plus Titanium;total
+PSU0382;NOX URANO VX;73.87;750;80 Plus Bronze;nao
+PSU0383;Silverstone Strider Platinum S;292.99;1200;80 Plus Platinum;total
+PSU0384;Thermaltake Toughpower iRGB PLUS 750;118.5;750;80 Plus Gold;total
+PSU0385;GameMax RGB Rainbow;160.99;1050;80 Plus Gold;total
+PSU0386;GameMax RGB Pro;139.99;1050;80 Plus Gold;total
+PSU0387;EVGA SuperNOVA 1000 T2;649.99;1000;80 Plus Titanium;total
+PSU0388;Super Flower Zillion FG;139.99;1050;80 Plus Gold;total
+PSU0389;Silverstone Strider Platinum;162.22;650;80 Plus Platinum;total
+PSU0390;NZXT E850;134.94;850;80 Plus Gold;total
+PSU0391;Cooler Master XG850 Plus;145.99;850;80 Plus Platinum;total
+PSU0392;SHARKOON SilentStorm Cool Zero 650;169.64;650;80 Plus Gold;total
+PSU0393;Gigabyte AORUS P GM;180.31;750;80 Plus Gold;total
+PSU0394;Corsair AX850;319.99;850;80 Plus Gold;total
+PSU0395;Corsair TX650;255;650;80 Plus;nao
+PSU0396;Cooler Master MWE Gold V2 ATX3.0;313;1250;80 Plus Gold;total
+PSU0397;EVGA 500 BA;109.99;500;80 Plus Bronze;nao
+PSU0398;SeaSonic VERTEX PX-750;324.46;750;80 Plus Platinum;total
+PSU0399;Xilence XP600R6;174.35;600;sem selo 80 Plus;nao
+PSU0400;FSP Group Hydro PTM PRO;139.99;850;80 Plus Platinum;total
+PSU0401;Silverstone Strider Platinum S;215.21;1000;80 Plus Platinum;total
+PSU0402;SeaSonic FOCUS GX;486.87;1000;80 Plus Gold;total
+PSU0403;RAIJINTEK AMPERE;162.9;1200;80 Plus Platinum;total
+PSU0404;NZXT C (2019);215.01;850;80 Plus Gold;total
+PSU0405;Razer Katana Chroma;389.99;1200;80 Plus Platinum;total
+PSU0406;RAIJINTEK AMPERE;139.9;1000;80 Plus Platinum;total
+PSU0407;EVGA SuperNOVA 650 P2;399.99;650;80 Plus Platinum;total
+PSU0408;Silverstone Essential;91.98;550;80 Plus Gold;semi
+PSU0409;Xilence XP750R6.2;94.75;750;80 Plus;nao
+PSU0410;Sparkle FSP300-60ATV;59.99;300;sem selo 80 Plus;nao
+PSU0411;Antec NE1300G M ATX3.0;236.67;1300;80 Plus Gold;total
+PSU0412;RAIJINTEK AMPERE;169.9;1200;80 Plus Platinum;total
+PSU0413;Thermaltake Toughpower GF1 PE;169.99;750;80 Plus Gold;total
+PSU0414;Inter-Tech Argus RGB CM II;213.83;650;80 Plus Gold;semi
+PSU0415;Silverstone Essential;107.51;750;80 Plus Gold;semi
+PSU0416;MSI MAG A-GL PCIE5 II;155.09;1000;80 Plus Gold;total
+PSU0417;Silverstone Strider;487.49;1500;80 Plus Silver;total
+PSU0418;FSP Group Hydro PTM PRO;129.99;750;80 Plus Platinum;total
+PSU0419;Enermax MAXREVO SLI;139.99;1350;80 Plus Gold;total
+PSU0420;Silverstone DA750 Gold;148.72;750;80 Plus Gold;total
+PSU0421;Antec High Current Gamer PRO ATX3.1;292.7;1000;80 Plus Platinum;total
+PSU0422;Inter-Tech Argus RGB CM II;239.14;750;80 Plus Gold;semi
+PSU0423;Chieftec ATMOS;207.7;850;80 Plus Gold;total
+PSU0424;Silverstone ST75F-GS-V3;125.99;750;80 Plus Gold;total
+PSU0425;Gigabyte UD850GM-A;109.99;850;80 Plus Gold;total
+PSU0426;Azza ARGB;64.98;650;80 Plus Bronze;nao
+PSU0427;Silverstone Strider Platinum;150.38;750;80 Plus Platinum;total
+PSU0428;FSP Group Hydro GE;84.99;650;80 Plus Gold;total
+PSU0429;PC Cooler YS850;129.99;850;80 Plus Gold;total
+PSU0430;EVGA SuperNOVA 1600 G2;599.99;1600;80 Plus Gold;total
+PSU0431;Silverstone Essential;95.32;750;80 Plus Gold;nao
+PSU0432;In Win P130II;249;1300;80 Plus Platinum;total
+PSU0433;EVGA 710 BP;200.29;710;80 Plus Bronze;nao
+PSU0434;PC Power & Cooling Silencer;186.89;1050;80 Plus Platinum;total
+PSU0435;Thermaltake TOUGHPOWER PF1 ARGB;199.98;850;80 Plus Platinum;total
+PSU0436;Chieftec ATMOS;181.58;750;80 Plus Gold;total
+PSU0437;Silverstone Strider Titanium;363.99;1100;80 Plus Titanium;total
+PSU0438;Silverstone ST85F-GS-V2;131.33;850;80 Plus Gold;total
+PSU0439;Antec High Current Gamer;155.31;620;80 Plus Bronze;semi
+PSU0440;Thermaltake Smart BM2;327.49;750;80 Plus Bronze;semi
+PSU0441;Thermaltake Smart SE;243.57;630;sem selo 80 Plus;semi
+PSU0442;Antec Signature Platinum;384.9;1300;80 Plus Platinum;total
+PSU0443;ADATA XPG FUSION 1600;599.99;1600;80 Plus Titanium;total
+PSU0444;Thermaltake Smart SE;145;530;sem selo 80 Plus;semi
+PSU0445;PC Cooler YS1000;179.99;1000;80 Plus Gold;total
+PSU0446;In Win P105II;199;1050;80 Plus Platinum;total
+PSU0447;Corsair AX650;250;650;80 Plus Gold;total
+PSU0448;In Win P85;211.74;850;80 Plus Gold;total
+PSU0449;Antec Earthwatts Green;108.11;500;80 Plus;nao
+PSU0450;Corsair TX750 V2;300;750;80 Plus Bronze;nao
+PSU0451;Fractal Design Ion Gold;238;550;80 Plus Gold;total
+PSU0452;Thermaltake Smart;196.56;750;80 Plus Bronze;semi
+PSU0453;Rosewill CFZ;99.99;750;80 Plus Bronze;semi
+PSU0454;Rosewill VALENS-600;140;600;80 Plus Gold;nao
+PSU0455;Rosewill Green;80;430;80 Plus;nao
+PSU0456;Cougar GEX;159;1050;80 Plus Gold;total
+PSU0457;Inter-Tech Argus RGB II;192.22;600;80 Plus Bronze;nao
+PSU0458;Thermaltake Toughpower;409.46;1500;80 Plus Gold;semi
+PSU0459;Logisys PS480D;29.99;480;sem selo 80 Plus;nao
+PSU0460;Logisys PS480D2;30.99;480;sem selo 80 Plus;nao
+PSU0461;Cougar POLAR;199.99;1200;80 Plus Platinum;total
+PSU0462;FSP Group Hydro PTM PRO;249.99;1000;80 Plus Platinum;total
+PSU0463;Antec True Power;222.02;850;80 Plus Bronze;total
+PSU0464;Thermaltake Toughpower PF1 - TT Premium Edition;362.22;1050;80 Plus Platinum;total
+PSU0465;Inter-Tech Argus RGB II;173.8;700;80 Plus Bronze;nao
+PSU0466;Cougar POLAR;209;1050;80 Plus Platinum;total
+PSU0467;Xilence XP1250MR9.2;475.05;1250;80 Plus Gold;total
+PSU0468;Antec Basiq;84;350;sem selo 80 Plus;nao
+PSU0469;In Win P65;131;650;80 Plus Gold;total
+PSU0470;CoolMax CL-500B;44.72;500;sem selo 80 Plus;nao
+PSU0471;Silverstone Strider Platinum;326.99;1200;80 Plus Platinum;total
+PSU0472;Antec Earthwatts Green;114.64;430;80 Plus Bronze;nao
+PSU0473;Rosewill Green;170;530;80 Plus;nao
+PSU0474;Xilence XP550R9;158;550;80 Plus Gold;nao
+PSU0475;Thermaltake EVO_Blue;114.99;650;80 Plus Gold;semi
+PSU0476;SeaSonic SS-400ET Bronze;89;400;80 Plus Bronze;nao
+PSU0477;EVGA SuperNOVA 850 GA;307.99;850;80 Plus Gold;total
+PSU0478;Rosewill PMG750;114.99;750;80 Plus Gold;total
+PSU0479;Antec Earthwatts;124.98;500;80 Plus Bronze;nao
+PSU0480;PC Power & Cooling Silencer MK III;118.49;750;80 Plus Gold;semi
+PSU0481;SeaSonic SS-850HT Silver;169;850;80 Plus Silver;nao
+PSU0482;Chieftec Polaris 3.0;220.09;1050;80 Plus Gold;total
+PSU0483;CoolMax ZX-700;134.18;700;80 Plus;nao
+PSU0484;VisionTek 900488;64.98;550;sem selo 80 Plus;total
+PSU0485;Xilence XP750R12.ARGB;208.57;750;80 Plus Gold;nao
+PSU0486;PC Power & Cooling Silencer;282.08;1200;80 Plus Platinum;total
+PSU0487;Chieftec Polaris 3.0;281.83;850;80 Plus Gold;total
+PSU0488;XFX P1-650X-CAG9;101.3;650;80 Plus Bronze;total
+PSU0489;Corsair TX750 V2;300;750;80 Plus Bronze;nao
+PSU0490;CoolMax CL-700B;63;700;sem selo 80 Plus;nao
+PSU0491;SeaSonic SS-600ES;129.01;600;80 Plus Bronze;nao
+PSU0492;SeaSonic Platinum;134.69;600;80 Plus Bronze;nao
+PSU0493;XFX Black Edition;126.99;750;80 Plus Silver;total
+PSU0494;CoolMax ZU-1000B;301.6;1000;80 Plus Bronze;semi
+PSU0495;CoolMax RM-1000B;103.59;1000;sem selo 80 Plus;nao
+PSU0496;HEC XP1080;108.56;1080;sem selo 80 Plus;total
+PSU0497;CoolMax CUG-950B;103.11;950;sem selo 80 Plus;total
+PSU0498;iStarUSA TC-1200PD8G;309.99;1200;sem selo 80 Plus;total

@@ -1,0 +1,1018 @@
+id;nome;preco;tipo;maiorPlacaSuportada;baias35
+CASE0001;Montech XR;83.59;ATX Mid Tower;ATX;2
+CASE0002;Phanteks XT PRO;67.98;ATX Mid Tower;ATX;2
+CASE0003;NZXT H5 Flow (2024);84.99;ATX Mid Tower;ATX;1
+CASE0004;Corsair 3500X ARGB;115.99;ATX Mid Tower;ATX;2
+CASE0005;Cooler Master MasterBox Q300L;45.98;MicroATX Mini Tower;MicroATX;1
+CASE0006;Corsair 4000D Airflow;94.99;ATX Mid Tower;ATX;2
+CASE0007;Lian Li Lancool 207;81.99;ATX Mid Tower;ATX;2
+CASE0008;NZXT H9 Flow (2023);119.99;ATX Mid Tower;ATX;2
+CASE0009;Lian Li O11 VISION COMPACT;124.99;ATX Mid Tower;ATX;2
+CASE0010;Corsair 3500X ARGB;115.99;ATX Mid Tower;ATX;2
+CASE0011;Montech AIR 100 ARGB;69.9;MicroATX Mid Tower;MicroATX;2
+CASE0012;Montech AIR 903 MAX;74.99;ATX Mid Tower;ATX;2
+CASE0013;Lian Li A3-mATX;72.98;MicroATX Mini Tower;MicroATX;1
+CASE0014;Fractal Design North;139.99;ATX Mid Tower;ATX;2
+CASE0015;HYTE Y70 Touch Infinite;439.95;ATX Mid Tower;ATX;2
+CASE0016;Fractal Design North XL;179.99;ATX Full Tower;ATX;2
+CASE0017;Lian Li O11 VISION COMPACT;124.99;ATX Mid Tower;ATX;2
+CASE0018;NZXT H5 Flow (2024);59.99;ATX Mid Tower;ATX;1
+CASE0019;Lian Li A3-mATX;89.99;MicroATX Mini Tower;MicroATX;1
+CASE0020;Phanteks XT PRO ULTRA;80.98;ATX Mid Tower;ATX;2
+CASE0021;NZXT H9 Flow (2023);99.99;ATX Mid Tower;ATX;2
+CASE0022;Montech XR;79.89;ATX Mid Tower;ATX;2
+CASE0023;Lian Li O11D EVO RGB;159.99;ATX Mid Tower;ATX;4
+CASE0024;NZXT H6 Flow;109.97;ATX Mid Tower;ATX;1
+CASE0025;Montech AIR 903 BASE;64.98;ATX Mid Tower;ATX;2
+CASE0026;HYTE Y70 Touch Infinite;564.4;ATX Mid Tower;ATX;2
+CASE0027;NZXT H6 Flow;89.97;ATX Mid Tower;ATX;1
+CASE0028;Corsair FRAME 4000D RS ARGB;104.99;ATX Mid Tower;ATX;2
+CASE0029;NZXT H3 Flow;69.98;MicroATX Mid Tower;MicroATX;1
+CASE0030;Fractal Design Terra;179.99;Mini ITX Desktop;MiniITX;0
+CASE0031;Antec C5 ARGB;114.99;ATX Mid Tower;ATX;1
+CASE0032;Fractal Design Pop XL Air;119.97;ATX Full Tower;ATX;3
+CASE0033;Lian Li LANCOOL 217;127.5;ATX Mid Tower;ATX;1
+CASE0034;Lian Li O11 Dynamic EVO XL;254.98;ATX Full Tower;ATX;4
+CASE0035;Montech KING 95 PRO;148.98;ATX Mid Tower;ATX;5
+CASE0036;Fractal Design Meshify C;109.99;ATX Mid Tower;ATX;2
+CASE0037;Cooler Master MasterBox NR200;67.29;Mini ITX Desktop;MiniITX;2
+CASE0038;Okinos Aqua 3;64.98;MicroATX Mini Tower;MicroATX;2
+CASE0039;Lian Li LANCOOL 216 RGB;102.97;ATX Mid Tower;ATX;2
+CASE0040;HYTE Y70;219.99;ATX Mid Tower;ATX;2
+CASE0041;Fractal Design Pop Air;79.99;ATX Mid Tower;ATX;2
+CASE0042;NZXT H7 Flow (2024);129.99;ATX Mid Tower;ATX;2
+CASE0043;MUSETEX Y6;85.48;ATX Mid Tower;ATX;2
+CASE0044;Corsair 3000D AIRFLOW;94.99;ATX Mid Tower;ATX;2
+CASE0045;Lian Li O11 Vision;142.99;ATX Mid Tower;ATX;2
+CASE0046;Fractal Design North;139.99;ATX Mid Tower;ATX;2
+CASE0047;HYTE Y70;219.99;ATX Mid Tower;ATX;2
+CASE0048;Lian Li O11D EVO RGB;159.99;ATX Mid Tower;ATX;4
+CASE0049;Montech X3 Mesh;54.99;ATX Mid Tower;ATX;2
+CASE0050;Cooler Master Elite 301 Lite;64.94;MicroATX Mini Tower;MicroATX;1
+CASE0051;Fractal Design Terra;179.99;Mini ITX Desktop;MiniITX;0
+CASE0052;Corsair FRAME 4000D;104.99;ATX Mid Tower;ATX;2
+CASE0053;NZXT H6 Flow RGB;129.97;ATX Mid Tower;ATX;1
+CASE0054;Asus Prime AP201;89.97;MicroATX Mini Tower;MicroATX;3
+CASE0055;Montech XR Wood;79.9;ATX Mid Tower;ATX;2
+CASE0056;Montech X5M;56;MicroATX Mini Tower;MicroATX;2
+CASE0057;Lian Li A3-mATX;89.99;MicroATX Mini Tower;MicroATX;1
+CASE0058;Antec C8;99.99;ATX Full Tower;ATX;2
+CASE0059;Thermaltake Versa H18;118.5;MicroATX Mini Tower;MicroATX;2
+CASE0060;Silverstone ALTA F2;1062.27;ATX Full Tower;ATX;8
+CASE0061;NZXT H6 Flow RGB;134.97;ATX Mid Tower;ATX;1
+CASE0062;Corsair 5000D AIRFLOW;174.99;ATX Mid Tower;ATX;2
+CASE0063;Fractal Design Ridge PCIe 4.0;129.99;Mini ITX Tower;MiniITX;0
+CASE0064;Corsair 3500X;99.99;ATX Mid Tower;ATX;2
+CASE0065;NZXT H9 Elite;169.97;ATX Mid Tower;ATX;2
+CASE0066;Zalman T3 PLUS;39.5;MicroATX Mid Tower;MicroATX;1
+CASE0067;Antec FLUX PRO;164.99;ATX Full Tower;ATX;4
+CASE0068;Cooler Master Elite 301;49.99;MicroATX Mid Tower;MicroATX;1
+CASE0069;Lian Li O11 Dynamic EVO XL;249.99;ATX Full Tower;ATX;4
+CASE0070;Jonsbo Jonsplus Z20;99;MicroATX Desktop;MicroATX;1
+CASE0071;Fractal Design Pop Mini Air;99.99;MicroATX Mid Tower;MicroATX;2
+CASE0072;Azza Fighter;59.99;ATX Mid Tower;ATX;2
+CASE0073;Fractal Design North XL;194.97;ATX Full Tower;ATX;2
+CASE0074;Corsair 4000D Airflow;103.59;ATX Mid Tower;ATX;2
+CASE0075;MSI MAG FORGE 321R AIRFLOW;89.99;ATX Mid Tower;ATX;2
+CASE0076;Jonsbo D32 PRO;71.99;MicroATX Desktop;MicroATX;2
+CASE0077;Lian Li A4-H20 X4;154.99;Mini ITX Desktop;MiniITX;0
+CASE0078;Lian Li O11 Vision;138.97;ATX Mid Tower;ATX;2
+CASE0079;Fractal Design North;139.99;ATX Mid Tower;ATX;2
+CASE0080;Antec C5 ARGB;104.99;ATX Mid Tower;ATX;1
+CASE0081;Okinos Cypress 3;64.98;MicroATX Mini Tower;MicroATX;2
+CASE0082;Fractal Design Focus G;59.99;ATX Mid Tower;ATX;2
+CASE0083;Thermaltake View 170 ARGB;62.99;MicroATX Mini Tower;MicroATX;1
+CASE0084;NZXT H5 Flow RGB (2024);119.99;ATX Mid Tower;ATX;1
+CASE0085;Fractal Design Terra;179.99;Mini ITX Desktop;MiniITX;0
+CASE0086;NZXT H9 Flow RGB+ (2025);289.99;ATX Mid Tower;ATX;2
+CASE0087;Lian Li Lancool 207;89.99;ATX Mid Tower;ATX;2
+CASE0088;NZXT H9 Elite;211.99;ATX Mid Tower;ATX;2
+CASE0089;Corsair 7000D AIRFLOW;289.99;ATX Full Tower;ATX;6
+CASE0090;Lian Li ODYSSEY X;1468.05;ATX Full Tower;ATX;3
+CASE0091;Lian Li LANCOOL 216;111.97;ATX Mid Tower;ATX;2
+CASE0092;Thermaltake View 270 Plus TG ARGB;78.99;ATX Mid Tower;ATX;2
+CASE0093;Antec FLUX;104.99;ATX Mid Tower;ATX;2
+CASE0094;Lian Li A3-mATX;72.98;MicroATX Mini Tower;MicroATX;1
+CASE0095;Cooler Master MasterBox NR200P V2;109.99;Mini ITX Desktop;MiniITX;1
+CASE0096;Montech KING 95 PRO;139;ATX Mid Tower;ATX;5
+CASE0097;Corsair 9000D RGB AIRFLOW;519.99;ATX Full Tower;ATX;5
+CASE0098;Thermaltake V100 Perforated;49.99;ATX Mid Tower;ATX;2
+CASE0099;Mars Gaming MC-S2;79.34;ATX Mid Tower;ATX;1
+CASE0100;Corsair FRAME 4000D RS;94.99;ATX Mid Tower;ATX;2
+CASE0101;Fractal Design Focus 2;74.99;ATX Mid Tower;ATX;2
+CASE0102;Asus ROG Strix Helios;234.97;ATX Full Tower;ATX;2
+CASE0103;Fractal Design Pop Air RGB;99.99;ATX Mid Tower;ATX;2
+CASE0104;Zalman CUBIX;37.99;MicroATX Mini Tower;MicroATX;1
+CASE0105;NZXT H9 Flow (2025);164.99;ATX Mid Tower;ATX;2
+CASE0106;Montech KING 65 PRO;94.99;ATX Mid Tower;ATX;2
+CASE0107;Fractal Design Define R5;124.99;ATX Mid Tower;ATX;8
+CASE0108;Cooler Master MasterBox Q300L;36.99;MicroATX Mini Tower;MicroATX;1
+CASE0109;NZXT H9 Flow RGB+ (2025);289.99;ATX Mid Tower;ATX;2
+CASE0110;Cooler Master Q300L V2;55.98;MicroATX Mini Tower;MicroATX;1
+CASE0111;Antec C8 Wood;119.99;ATX Full Tower;ATX;2
+CASE0112;Lian Li O11 Dynamic Mini;229;ATX Mid Tower;ATX;2
+CASE0113;Montech AIR 100 ARGB;69.98;MicroATX Mid Tower;MicroATX;2
+CASE0114;HYTE Y60;179.99;ATX Mid Tower;ATX;2
+CASE0115;MUSETEX K2;74.98;ATX Mid Tower;ATX;2
+CASE0116;Fractal Design Ridge PCIe 4.0;142.97;Mini ITX Tower;MiniITX;0
+CASE0117;HYTE Y70 Touch Infinite;399.99;ATX Mid Tower;ATX;2
+CASE0118;Zalman S2;49.98;ATX Mid Tower;ATX;2
+CASE0119;Fractal Design North XL;179.99;ATX Full Tower;ATX;2
+CASE0120;Zalman T8;42.95;ATX Mid Tower;ATX;2
+CASE0121;Jonsbo C6-ITX;62;Mini ITX Desktop;MiniITX;1
+CASE0122;Lian Li A4-H20 A4;154.99;Mini ITX Desktop;MiniITX;0
+CASE0123;GameMax Nova N5;50.99;ATX Mid Tower;ATX;2
+CASE0124;Lian Li LANCOOL III RGB;179.99;ATX Mid Tower;ATX;4
+CASE0125;SAMA SV01;79.99;ATX Mid Tower;ATX;2
+CASE0126;be quiet! Pure Base 500DX;109.9;ATX Mid Tower;ATX;2
+CASE0127;NZXT H3 Flow;69.98;MicroATX Mid Tower;MicroATX;1
+CASE0128;NZXT H5 Flow RGB (2024);89.99;ATX Mid Tower;ATX;1
+CASE0129;Fractal Design Torrent;204.99;ATX Mid Tower;ATX;2
+CASE0130;Montech AIR 100 LITE;79.98;MicroATX Mid Tower;MicroATX;2
+CASE0131;Lian Li A3-mATX;89.99;MicroATX Mini Tower;MicroATX;1
+CASE0132;Thermaltake Versa H16 ARGB;54.99;MicroATX Mini Tower;MicroATX;2
+CASE0133;GameMax Vista M;53.9;MicroATX Mini Tower;MicroATX;2
+CASE0134;Phanteks Eclipse G370A;56.98;ATX Mid Tower;ATX;0
+CASE0135;Thermaltake View 170 ARGB;67.99;MicroATX Mini Tower;MicroATX;1
+CASE0136;Montech AIR 903 BASE;69;ATX Mid Tower;ATX;2
+CASE0137;MSI MAG PANO 100R PZ;159.99;ATX Mid Tower;ATX;2
+CASE0138;GAMDIAS TALOS E3 MESH;59.99;ATX Mid Tower;ATX;2
+CASE0139;Antec NX200M;92.97;MicroATX Mid Tower;MicroATX;2
+CASE0140;Fractal Design Meshify 2;164.99;ATX Mid Tower;ATX;6
+CASE0141;Fractal Design Node 804;134.99;MicroATX Mid Tower;MicroATX;10
+CASE0142;Phanteks NV5 MKII;120.98;ATX Mid Tower;ATX;3
+CASE0143;Phanteks EVOLV X2;174.98;ATX Mid Tower;ATX;2
+CASE0144;NZXT H7 Flow RGB (2024);149.99;ATX Mid Tower;ATX;2
+CASE0145;Cooler Master MasterBox NR200;89.99;Mini ITX Desktop;MiniITX;2
+CASE0146;HYTE Y40;129.99;ATX Mid Tower;ATX;1
+CASE0147;Montech X5;75;ATX Mid Tower;ATX;2
+CASE0148;HAVN HS420;229.99;ATX Mid Tower;ATX;5
+CASE0149;Thermaltake Versa H18;54.99;MicroATX Mini Tower;MicroATX;2
+CASE0150;Corsair iCUE 4000X RGB;144.99;ATX Mid Tower;ATX;2
+CASE0151;Fractal Design Meshify 3;154.99;ATX Mid Tower;ATX;2
+CASE0152;Fractal Design North;154.97;ATX Mid Tower;ATX;2
+CASE0153;Thermaltake Core V1;53.68;Mini ITX Desktop;MiniITX;2
+CASE0154;HYTE Y60 Snow White;179.99;ATX Mid Tower;ATX;2
+CASE0155;Fractal Design Node 304;109.99;Mini ITX Tower;MiniITX;6
+CASE0156;Cooler Master MasterBox TD500 Mesh V2;107.89;ATX Mid Tower;ATX;2
+CASE0157;Lian Li Lancool 207 Digital;104.99;ATX Mid Tower;ATX;2
+CASE0158;Corsair 6500X;199.99;ATX Mid Tower;ATX;2
+CASE0159;MSI MAG PANO 100R PZ;159.99;ATX Mid Tower;ATX;2
+CASE0160;Montech X5M;56;MicroATX Mini Tower;MicroATX;2
+CASE0161;Fractal Design Pop Mini Air;99.99;MicroATX Mid Tower;MicroATX;2
+CASE0162;DIYPC DIY-S07;43.97;ATX Mid Tower;ATX;2
+CASE0163;Thermaltake Versa H17;49.99;MicroATX Mini Tower;MicroATX;2
+CASE0164;Jonsbo TK-0;129.99;Mini ITX Desktop;MiniITX;1
+CASE0165;Thermaltake Versa H21;47.99;ATX Mid Tower;ATX;3
+CASE0166;Corsair 2500X;145.13;MicroATX Mini Tower;MicroATX;2
+CASE0167;Thermaltake View 270 Plus TG ARGB;89.99;ATX Mid Tower;ATX;2
+CASE0168;HYTE Y70;219.99;ATX Mid Tower;ATX;2
+CASE0169;Antec AX20;98.32;ATX Mid Tower;ATX;2
+CASE0170;Montech AIR 903 MAX;89.99;ATX Mid Tower;ATX;2
+CASE0171;Fractal Design Define 7;194.99;ATX Mid Tower;ATX;6
+CASE0172;MSI MAG FORGE 100R;157.02;ATX Mid Tower;ATX;2
+CASE0173;NZXT H7 Flow (2024);109.99;ATX Mid Tower;ATX;2
+CASE0174;Fractal Design Meshify 2 XL;219.99;ATX Full Tower;ATX;6
+CASE0175;Corsair 3500X;89.99;ATX Mid Tower;ATX;2
+CASE0176;Corsair FRAME 4000D RS ARGB;124.99;ATX Mid Tower;ATX;2
+CASE0177;MSI MAG FORGE 112R;89.99;ATX Mid Tower;ATX;2
+CASE0178;Lian Li O11 Vision Chrome;164;ATX Mid Tower;ATX;2
+CASE0179;HAVN HS420 VGPU;299.99;ATX Mid Tower;ATX;5
+CASE0180;Corsair iCUE 4000X RGB;86.99;ATX Mid Tower;ATX;2
+CASE0181;Asus Prime AP201;79.98;MicroATX Mini Tower;MicroATX;3
+CASE0182;Lian Li ODYSSEY X;1486.88;ATX Full Tower;ATX;3
+CASE0183;Lian Li Vector V100R;94;ATX Mid Tower;ATX;1
+CASE0184;Thermaltake The Tower 300;99.99;MicroATX Mini Tower;MicroATX;3
+CASE0185;Asus TUF Gaming GT502;179.97;ATX Mid Tower;ATX;4
+CASE0186;Thermaltake The Tower 600;169.99;ATX Mid Tower;ATX;1
+CASE0187;Corsair iCUE LINK 3500X RGB;159.99;ATX Mid Tower;ATX;2
+CASE0188;Corsair 3000D RGB AIRFLOW;124.99;ATX Mid Tower;ATX;2
+CASE0189;Cooler Master N400;64.99;ATX Mid Tower;ATX;7
+CASE0190;Asus Prime AP201;83.99;MicroATX Mini Tower;MicroATX;3
+CASE0191;Lian Li LANCOOL 216 RGB;105.97;ATX Mid Tower;ATX;2
+CASE0192;NZXT H9 Flow (2025);159.99;ATX Mid Tower;ATX;2
+CASE0193;Fractal Design Define 7 XL;224.99;ATX Full Tower;ATX;6
+CASE0194;be quiet! Pure Base 501 Airflow;106.99;ATX Mid Tower;ATX;2
+CASE0195;Cooler Master N200;59.99;MicroATX Mini Tower;MicroATX;2
+CASE0196;Fractal Design Pop Air;84.99;ATX Mid Tower;ATX;2
+CASE0197;BGears b-Vortex-RGB;48.99;ATX Mid Tower;ATX;2
+CASE0198;Lian Li LANCOOL 205M MESH;89.99;MicroATX Mini Tower;MicroATX;2
+CASE0199;Jonsbo N4;119.99;MicroATX Desktop;MicroATX;6
+CASE0200;be quiet! Light Base 600 LX;179.9;ATX Mid Tower;ATX;1
+CASE0201;BGears b-Pellucid;54.99;MicroATX Mini Tower;MicroATX;1
+CASE0202;Vetroo AL900;84.99;ATX Mid Tower;ATX;0
+CASE0203;Phanteks XT PRO ULTRA;81.98;ATX Mid Tower;ATX;2
+CASE0204;Thermaltake View 380 ARGB;103.99;ATX Mid Tower;ATX;1
+CASE0205;Fractal Design Pop XL Silent;109.99;ATX Full Tower;ATX;3
+CASE0206;HYTE Y70 Touch Infinite;419.99;ATX Mid Tower;ATX;2
+CASE0207;Corsair iCUE 7000X RGB;359.99;ATX Full Tower;ATX;6
+CASE0208;SAMA SV01;79.99;ATX Mid Tower;ATX;2
+CASE0209;PC Cooler I100 PRO MESH;101.69;Mini ITX Desktop;MiniITX;1
+CASE0210;Montech X3 Mesh;69.98;ATX Mid Tower;ATX;2
+CASE0211;Cooler Master MasterBox NR200P V2;104.99;Mini ITX Desktop;MiniITX;1
+CASE0212;Lian Li LANCOOL 217;124.99;ATX Mid Tower;ATX;1
+CASE0213;Antec C3 ARGB;97.19;ATX Mid Tower;ATX;1
+CASE0214;Thermaltake Versa H16 ARGB;49.99;MicroATX Mini Tower;MicroATX;2
+CASE0215;NZXT H5 Flow RGB (2023);59.99;ATX Mid Tower;ATX;1
+CASE0216;Fractal Design Focus 2;77.98;ATX Mid Tower;ATX;2
+CASE0217;Asus A31;74.98;ATX Mid Tower;ATX;2
+CASE0218;Corsair iCUE 5000D RGB AIRFLOW;204.99;ATX Mid Tower;ATX;2
+CASE0219;Antec C8 Curve Wood;152.99;ATX Mid Tower;ATX;1
+CASE0220;Jonsbo C6 MAX;79.99;MicroATX Desktop;MicroATX;1
+CASE0221;Zalman S3;49.99;ATX Mid Tower;ATX;2
+CASE0222;Phanteks XT View;99.98;ATX Mid Tower;ATX;2
+CASE0223;Cooler Master QUBE 500 Flatpack;79.98;ATX Mid Tower;ATX;4
+CASE0224;Thermaltake TR100;149.99;Mini ITX Desktop;MiniITX;0
+CASE0225;Montech SKY TWO;99.99;ATX Mid Tower;ATX;2
+CASE0226;BitFenix Nova Mesh SE;69.9;ATX Mid Tower;ATX;2
+CASE0227;Corsair iCUE LINK 3500X RGB;159.99;ATX Mid Tower;ATX;2
+CASE0228;MSI MPG GUNGNIR 110R;109.97;ATX Mid Tower;ATX;2
+CASE0229;DIYPC DIY-CUBE01;58.98;MicroATX Mini Tower;MicroATX;0
+CASE0230;Phanteks Enthoo Pro Tempered Glass;143.98;ATX Full Tower;ATX;6
+CASE0231;MSI MAG PANO M100R PZ;129.99;MicroATX Mid Tower;MicroATX;1
+CASE0232;Jonsbo D31 MESH;87.99;MicroATX Mini Tower;MicroATX;1
+CASE0233;Montech XR Wood;67.9;ATX Mid Tower;ATX;2
+CASE0234;Asus ProArt PA602;275.99;ATX Mid Tower;ATX;4
+CASE0235;GAMDIAS ATHENA M3;74.98;ATX Mid Tower;ATX;2
+CASE0236;Asus A21;57.99;MicroATX Mini Tower;MicroATX;2
+CASE0237;Fractal Design North XL;194.99;ATX Full Tower;ATX;2
+CASE0238;Corsair 6500X;199.99;ATX Mid Tower;ATX;2
+CASE0239;Jonsbo N5;254.99;ATX Full Tower;ATX;12
+CASE0240;Phanteks EVOLV X2;219.98;ATX Mid Tower;ATX;2
+CASE0241;Corsair 2500X;144.38;MicroATX Mini Tower;MicroATX;2
+CASE0242;Aerocool Prism V2 RGB;59.99;ATX Mid Tower;ATX;2
+CASE0243;SSUPD Meshroom D;99.99;Mini ITX Desktop;MiniITX;3
+CASE0244;Okinos Aqua 3;67.98;MicroATX Mini Tower;MicroATX;2
+CASE0245;SAMA ARGB-Q5;63.99;MicroATX Mini Tower;MicroATX;2
+CASE0246;Antec NX410;54.99;ATX Mid Tower;ATX;2
+CASE0247;Antec C8;119.99;ATX Full Tower;ATX;2
+CASE0248;Fractal Design Pop Mini Silent;84.99;MicroATX Mid Tower;MicroATX;2
+CASE0249;Lian Li Q58 (PCIe 4.0);94.99;Mini ITX Desktop;MiniITX;0
+CASE0250;HYTE Y70;219.99;ATX Mid Tower;ATX;2
+CASE0251;Corsair iCUE 4000D RGB AIRFLOW;89.99;ATX Mid Tower;ATX;2
+CASE0252;MSI MAG PANO M100R PZ;127.76;MicroATX Mid Tower;MicroATX;1
+CASE0253;Fractal Design Era 2;212.98;Mini ITX Tower;MiniITX;0
+CASE0254;ZZEW A1 Plus;109.99;Mini ITX Tower;MiniITX;0
+CASE0255;Fractal Design Meshify 3 Ambience Pro RGB;239.99;ATX Mid Tower;ATX;2
+CASE0256;Jonsbo C6;60;MicroATX Mini Tower;MicroATX;1
+CASE0257;Jonsbo N3;154.99;Mini ITX Desktop;MiniITX;0
+CASE0258;be quiet! Light Base 900 FX;249.9;ATX Full Tower;ATX;1
+CASE0259;Thermaltake View 380 XL TG ARGB;99.99;ATX Mid Tower;ATX;1
+CASE0260;Cooler Master HAF 700 EVO;449.99;ATX Full Tower;ATX;12
+CASE0261;darkFlash DB330M;59.49;MicroATX Mini Tower;MicroATX;1
+CASE0262;Corsair 2000D AIRFLOW;139.99;Mini ITX Tower;MiniITX;0
+CASE0263;Corsair 2500D Airflow;101.93;MicroATX Mini Tower;MicroATX;2
+CASE0264;Corsair 2000D AIRFLOW;119.99;Mini ITX Tower;MiniITX;0
+CASE0265;be quiet! Silent Base 802;189.9;ATX Mid Tower;ATX;3
+CASE0266;Fractal Design Mood;162.97;Mini ITX Tower;MiniITX;1
+CASE0267;HYTE Y40;129.99;ATX Mid Tower;ATX;1
+CASE0268;Antec C8;199.8;ATX Full Tower;ATX;2
+CASE0269;Fractal Design Meshify 3;154.99;ATX Mid Tower;ATX;2
+CASE0270;DARKROCK Classico Storage Master;89.99;ATX Mid Tower;ATX;10
+CASE0271;Corsair iCUE 220T RGB Airflow;84.98;ATX Mid Tower;ATX;2
+CASE0272;HYTE Y40;129.99;ATX Mid Tower;ATX;1
+CASE0273;Zalman P30;79.99;MicroATX Mini Tower;MicroATX;2
+CASE0274;Corsair 9000D RGB AIRFLOW;519.99;ATX Full Tower;ATX;5
+CASE0275;Jonsbo N10;61.99;Mini ITX Tower;MiniITX;0
+CASE0276;ENDORFY Ventum 200 Air;64;ATX Mid Tower;ATX;1
+CASE0277;HAVN HS420 VGPU;299.99;ATX Mid Tower;ATX;5
+CASE0278;Jonsbo N2;136.99;Mini ITX Desktop;MiniITX;5
+CASE0279;Antec AX61 ELITE;79.03;ATX Mid Tower;ATX;2
+CASE0280;Thermaltake TR100;149.99;Mini ITX Desktop;MiniITX;0
+CASE0281;Fractal Design Core 1000 USB 3.0;49.99;MicroATX Mid Tower;MicroATX;2
+CASE0282;HYTE Y60;179.99;ATX Mid Tower;ATX;2
+CASE0283;MSI MAG FORGE M100A;108.62;MicroATX Mid Tower;MicroATX;2
+CASE0284;HYTE Y70;219.99;ATX Mid Tower;ATX;2
+CASE0285;DIYPC ARGB-N1;71.99;MicroATX Mid Tower;MicroATX;2
+CASE0286;Phanteks XT M3;67.98;MicroATX Mid Tower;MicroATX;1
+CASE0287;Fractal Design Focus 2 RGB;89.99;ATX Mid Tower;ATX;2
+CASE0288;SAMA 3509;64.99;ATX Mid Tower;ATX;2
+CASE0289;Asus Prime AP201;84.99;MicroATX Mini Tower;MicroATX;3
+CASE0290;be quiet! Light Base 900 DX;204.9;ATX Full Tower;ATX;1
+CASE0291;DIYPC ARGB Q10;72.99;ATX Mid Tower;ATX;1
+CASE0292;Asus TUF Gaming GT501;164.99;ATX Mid Tower;ATX;4
+CASE0293;Asus TUF Gaming GT302 ARGB;166.03;ATX Mid Tower;ATX;2
+CASE0294;NZXT H5 Elite;195;ATX Mid Tower;ATX;1
+CASE0295;Fractal Design Pop XL Air;119.99;ATX Full Tower;ATX;3
+CASE0296;Silverstone ALTA D1;838.88;ATX Full Tower;ATX;4
+CASE0297;Corsair 6500D Airflow;199.99;ATX Mid Tower;ATX;2
+CASE0298;Fractal Design Meshify 3 XL Ambience Pro RGB;274.99;ATX Full Tower;ATX;2
+CASE0299;Fractal Design Core 1100;49.99;MicroATX Mini Tower;MicroATX;2
+CASE0300;Fractal Design Pop Air;99.99;ATX Mid Tower;ATX;2
+CASE0301;Cooler Master Elite 301 Lite;55.99;MicroATX Mini Tower;MicroATX;1
+CASE0302;Corsair iCUE 4000D RGB AIRFLOW;149.99;ATX Mid Tower;ATX;2
+CASE0303;NZXT H7 Flow RGB (2024);149.99;ATX Mid Tower;ATX;2
+CASE0304;Corsair iCUE LINK 6500X RGB;269.99;ATX Mid Tower;ATX;2
+CASE0305;Fractal Design Torrent;204.99;ATX Mid Tower;ATX;2
+CASE0306;MSI MPG GUNGNIR 300R AIRFLOW;129.99;ATX Mid Tower;ATX;2
+CASE0307;Fractal Design Torrent RGB;236.99;ATX Mid Tower;ATX;2
+CASE0308;Corsair iCUE 5000X RGB;204.99;ATX Mid Tower;ATX;2
+CASE0309;Asus ProArt PA602 Wood Edition;279.99;ATX Mid Tower;ATX;4
+CASE0310;Fractal Design Define 7 Compact;124.99;ATX Mid Tower;ATX;2
+CASE0311;Zalman S4;49.98;ATX Mid Tower;ATX;2
+CASE0312;Fractal Design Meshify 3 XL;184.99;ATX Full Tower;ATX;2
+CASE0313;Lian Li Lancool II Mesh;295;ATX Mid Tower;ATX;3
+CASE0314;Cooler Master NCORE 100 AIR;139.99;Mini ITX Tower;MiniITX;0
+CASE0315;Fractal Design Meshify 2 Compact TG Light Tint;147.98;ATX Mid Tower;ATX;2
+CASE0316;Fractal Design Mood;164.99;Mini ITX Tower;MiniITX;1
+CASE0317;Raidmax INFINITA i802 AIR;59.99;ATX Mid Tower;ATX;2
+CASE0318;be quiet! Pure Base 600;99.9;ATX Mid Tower;ATX;3
+CASE0319;GAMDIAS ATLAS M1;84.99;ATX Mid Tower;ATX;1
+CASE0320;Lian Li O11D EVO RGB Automobili Lamborghini;299.99;ATX Mid Tower;ATX;4
+CASE0321;ENDORFY Ventum 200 ARGB;72;ATX Mid Tower;ATX;1
+CASE0322;Corsair 2500X Walnut;159.99;MicroATX Mini Tower;MicroATX;2
+CASE0323;GameMax F46;66.99;ATX Mid Tower;ATX;2
+CASE0324;MUSETEX NN8;79.98;ATX Mid Tower;ATX;2
+CASE0325;Zalman CUBIX;37.99;MicroATX Mini Tower;MicroATX;1
+CASE0326;be quiet! Pure Base 500 FX;124.93;ATX Mid Tower;ATX;2
+CASE0327;Corsair FRAME 4000D;104.99;ATX Mid Tower;ATX;2
+CASE0328;Jonsbo Jonsplus Z20;104.98;MicroATX Desktop;MicroATX;1
+CASE0329;Jonsbo Jonsplus Z20;104;MicroATX Desktop;MicroATX;1
+CASE0330;Jonsbo D32 PRO;80.99;MicroATX Desktop;MicroATX;2
+CASE0331;Thermaltake AX700;399.99;ATX Full Tower;ATX;18
+CASE0332;Vetroo AL800;59.99;ATX Mid Tower;ATX;2
+CASE0333;Thermaltake View 380 ARGB;114.99;ATX Mid Tower;ATX;1
+CASE0334;iBuypower Trace 7 Mesh Pro ARGB;114.99;ATX Mid Tower;ATX;2
+CASE0335;BitFenix TRITON;69.9;ATX Mid Tower;ATX;2
+CASE0336;Fractal Design Pop Silent;84.99;ATX Mid Tower;ATX;2
+CASE0337;Asus TUF Gaming GT301;92.99;ATX Mid Tower;ATX;2
+CASE0338;HYTE REVOLT 3;129.99;Mini ITX Tower;MiniITX;1
+CASE0339;Cooler Master MasterBox TD500 Mesh V2;109.99;ATX Mid Tower;ATX;2
+CASE0340;Fractal Design Meshify C;99.99;ATX Mid Tower;ATX;2
+CASE0341;Zalman i4;59.99;ATX Mid Tower;ATX;2
+CASE0342;HAVN HS420;229.99;ATX Mid Tower;ATX;5
+CASE0343;Thermaltake The Tower 300;112.99;MicroATX Mini Tower;MicroATX;3
+CASE0344;Montech X5;75;ATX Mid Tower;ATX;2
+CASE0345;Jonsbo C6 Handle;64;MicroATX Mini Tower;MicroATX;1
+CASE0346;Montech Heritage PRO;109.9;MicroATX Mid Tower;MicroATX;1
+CASE0347;Phanteks NV5 MKII;135.98;ATX Mid Tower;ATX;3
+CASE0348;Thermaltake View 270 Plus TG ARGB;86.99;ATX Mid Tower;ATX;2
+CASE0349;Montech SKY TWO GX;117.1;ATX Mid Tower;ATX;2
+CASE0350;Thermaltake The Tower 250;149.95;Mini ITX Tower;MiniITX;1
+CASE0351;NZXT H9 Flow RGB (2025);209.99;ATX Mid Tower;ATX;2
+CASE0352;Corsair 5000D AIRFLOW;174.99;ATX Mid Tower;ATX;2
+CASE0353;Thermaltake The Tower 600;189.99;ATX Mid Tower;ATX;1
+CASE0354;NZXT H5 Elite;69.99;ATX Mid Tower;ATX;1
+CASE0355;be quiet! Light Base 600 DX;140.62;ATX Mid Tower;ATX;1
+CASE0356;Corsair 3000D AIRFLOW;99.99;ATX Mid Tower;ATX;2
+CASE0357;Jonsbo Jonsplus Z20;104;MicroATX Desktop;MicroATX;1
+CASE0358;Cooler Master MasterBox 600;294.6;ATX Mid Tower;ATX;2
+CASE0359;Phanteks XT View;98.99;ATX Mid Tower;ATX;2
+CASE0360;Fractal Design Meshify 2;159.99;ATX Mid Tower;ATX;6
+CASE0361;Lian Li LANCOOL 205M MESH;89.99;MicroATX Mini Tower;MicroATX;2
+CASE0362;Antec Performance 1 FT;122.99;ATX Full Tower;ATX;2
+CASE0363;darkFlash DB330M;69.98;MicroATX Mini Tower;MicroATX;1
+CASE0364;Rosewill Helium NAS;79.98;ATX Mid Tower;ATX;10
+CASE0365;Asus ProArt PA401 Wood Edition;139.99;ATX Mid Tower;ATX;2
+CASE0366;Zalman T6;52.08;ATX Mid Tower;ATX;2
+CASE0367;MSI MEG MAESTRO 700L PZ;409.99;ATX Mid Tower;ATX;0
+CASE0368;Cougar MX330-X;55.99;ATX Mid Tower;ATX;2
+CASE0369;DIYPC ARGB-G5;56.9;ATX Mid Tower;ATX;1
+CASE0370;Cooler Master HAF 500;99.99;ATX Mid Tower;ATX;2
+CASE0371;Corsair 2000D RGB AIRFLOW;199.99;Mini ITX Tower;MiniITX;0
+CASE0372;be quiet! Pure Base 500;79.9;ATX Mid Tower;ATX;2
+CASE0373;Vetroo AL700;68.98;ATX Mid Tower;ATX;1
+CASE0374;Corsair 2500D Airflow;103.67;MicroATX Mini Tower;MicroATX;2
+CASE0375;Fractal Design Meshify 3 XL;184.99;ATX Full Tower;ATX;2
+CASE0376;Antec CX600M ARGB;80.73;MicroATX Mini Tower;MicroATX;1
+CASE0377;Asus TUF Gaming GT502 Horizon;194.99;ATX Mid Tower;ATX;4
+CASE0378;DIYPC ARGB-G5;57.94;ATX Mid Tower;ATX;1
+CASE0379;NZXT H7 Flow (2022);129.99;ATX Mid Tower;ATX;2
+CASE0380;MSI MPG VELOX 100R;139.99;ATX Mid Tower;ATX;2
+CASE0381;Thermaltake View 270 Plus TG ARGB;88.99;ATX Mid Tower;ATX;2
+CASE0382;Lian Li O11 Air Mini;209.95;ATX Mid Tower;ATX;4
+CASE0383;be quiet! Silent Base 802;205.31;ATX Mid Tower;ATX;3
+CASE0384;ENDORFY Arx 700 ARGB;124.5;ATX Mid Tower;ATX;1
+CASE0385;Fractal Design Define 7 XL Dark;254.99;ATX Full Tower;ATX;6
+CASE0386;NZXT H5 Flow RGB (2023);119.99;ATX Mid Tower;ATX;1
+CASE0387;Corsair FRAME 4000D RS;94.99;ATX Mid Tower;ATX;2
+CASE0388;be quiet! Pure Base 501 Airflow;109.9;ATX Mid Tower;ATX;2
+CASE0389;Phanteks Enthoo Pro Closed Panel;155.16;ATX Full Tower;ATX;6
+CASE0390;Antec C8 ARGB;136.99;ATX Full Tower;ATX;2
+CASE0391;Thermaltake Core V1;59.99;Mini ITX Desktop;MiniITX;2
+CASE0392;HYTE Y70;219.99;ATX Mid Tower;ATX;2
+CASE0393;BitFenix CETO300;79;ATX Mid Tower;ATX;1
+CASE0394;Lian Li LANCOOL 205 Mesh C;117.99;ATX Mid Tower;ATX;2
+CASE0395;Silverstone SG13;74.61;Mini ITX Tower;MiniITX;1
+CASE0396;NZXT H7 Flow (2022);129.99;ATX Mid Tower;ATX;2
+CASE0397;Lian Li LANCOOL 205 Mesh C;119.99;ATX Mid Tower;ATX;2
+CASE0398;Thermaltake TR100;137.99;Mini ITX Desktop;MiniITX;0
+CASE0399;Zalman S3;52.99;ATX Mid Tower;ATX;2
+CASE0400;Fractal Design Focus G Mini;76.51;MicroATX Mini Tower;MicroATX;2
+CASE0401;Okinos Cypress 3;64.98;MicroATX Mini Tower;MicroATX;2
+CASE0402;Corsair 3000D RGB AIRFLOW;129.99;ATX Mid Tower;ATX;2
+CASE0403;NZXT H9 Flow RGB (2025);209.99;ATX Mid Tower;ATX;2
+CASE0404;be quiet! Shadow Base 800 FX;219.9;ATX Mid Tower;ATX;2
+CASE0405;Phanteks NV7;215.98;ATX Full Tower;ATX;2
+CASE0406;Asus A31;74.98;ATX Mid Tower;ATX;2
+CASE0407;Cooler Master QUBE 500 Flatpack;80.99;ATX Mid Tower;ATX;4
+CASE0408;Thermaltake S100;74.98;MicroATX Mini Tower;MicroATX;2
+CASE0409;Fractal Design Define 7 Mini;119.99;MicroATX Mini Tower;MicroATX;2
+CASE0410;be quiet! Light Base 600 LX;172.05;ATX Mid Tower;ATX;1
+CASE0411;Corsair iCUE LINK 6500X RGB;269.99;ATX Mid Tower;ATX;2
+CASE0412;Antec FLUX SE;104.99;ATX Mid Tower;ATX;2
+CASE0413;Silverstone FARA H1M;85.34;MicroATX Mini Tower;MicroATX;2
+CASE0414;BitFenix CETO300;79;ATX Mid Tower;ATX;1
+CASE0415;GAMDIAS TALOS E3 MESH;59.99;ATX Mid Tower;ATX;2
+CASE0416;Fractal Design Focus 2 RGB;89.99;ATX Mid Tower;ATX;2
+CASE0417;Jonsbo D32 PRO MESH;74.99;MicroATX Desktop;MicroATX;2
+CASE0418;Cooler Master MasterBox NR400 (w/ODD);77.98;MicroATX Mid Tower;MicroATX;4
+CASE0419;Jonsbo TK-3;124.88;ATX Mid Tower;ATX;2
+CASE0420;Asus TUF Gaming GT502;173.73;ATX Mid Tower;ATX;4
+CASE0421;Lian Li LANCOOL III RGB;300.47;ATX Mid Tower;ATX;4
+CASE0422;Corsair iCUE 7000X RGB;359.99;ATX Full Tower;ATX;6
+CASE0423;GameMax Defender MB;58.99;MicroATX Mini Tower;MicroATX;2
+CASE0424;Asus GX601;239.99;ATX Full Tower;ATX;2
+CASE0425;Cooler Master MasterBox MB520 ARGB;268.13;ATX Mid Tower;ATX;2
+CASE0426;Fractal Design Era 2;218.14;Mini ITX Tower;MiniITX;0
+CASE0427;Lian Li SUP01;79.99;ATX Mid Tower;ATX;2
+CASE0428;NZXT H7 Elite (2023);109.99;ATX Mid Tower;ATX;2
+CASE0429;Fractal Design Epoch;109.99;ATX Mid Tower;ATX;2
+CASE0430;Corsair iCUE 5000D RGB AIRFLOW;219.99;ATX Mid Tower;ATX;2
+CASE0431;Antec FLUX PRO;173.99;ATX Full Tower;ATX;4
+CASE0432;SAMA NEVIEW 4503;114.99;ATX Mid Tower;ATX;0
+CASE0433;Corsair iCUE 5000T LX RGB;344.99;ATX Mid Tower;ATX;2
+CASE0434;Thermaltake Core W200;549.99;ATX Full Tower;ATX;4
+CASE0435;Fractal Design Era 2;219.99;Mini ITX Tower;MiniITX;0
+CASE0436;NZXT H7 Flow (2022);139.98;ATX Mid Tower;ATX;2
+CASE0437;Jonsbo C6-ITX;62;Mini ITX Desktop;MiniITX;1
+CASE0438;Fractal Design Torrent Compact RGB;184.99;ATX Mid Tower;ATX;1
+CASE0439;ENDORFY Arx 700 Air;114;ATX Mid Tower;ATX;1
+CASE0440;Antec C3 ARGB;92.99;ATX Mid Tower;ATX;1
+CASE0441;HYTE Y70;219.99;ATX Mid Tower;ATX;2
+CASE0442;Fractal Design Meshify 2 Mini;289.73;MicroATX Mid Tower;MicroATX;2
+CASE0443;APNX V1;149.99;ATX Mid Tower;ATX;2
+CASE0444;Cooler Master TD300 Mesh;80.99;MicroATX Mini Tower;MicroATX;2
+CASE0445;Cooler Master Elite 302;64.98;MicroATX Mini Tower;MicroATX;1
+CASE0446;Antec FLUX;99.99;ATX Mid Tower;ATX;2
+CASE0447;Montech SKY TWO;109.31;ATX Mid Tower;ATX;2
+CASE0448;Zalman P10;69.96;MicroATX Mini Tower;MicroATX;2
+CASE0449;Aerocool Trinity Mini V2;89.66;MicroATX Mini Tower;MicroATX;2
+CASE0450;Thermaltake S100 Snow Edition;74.98;MicroATX Mini Tower;MicroATX;2
+CASE0451;Silverstone FARA H1M PRO;89.99;MicroATX Mini Tower;MicroATX;2
+CASE0452;Apevia PRISM;79.98;MicroATX Mid Tower;MicroATX;2
+CASE0453;HP OMEN 45L;349.99;ATX Mid Tower;ATX;2
+CASE0454;Jonsbo NV10;85;Mini ITX Desktop;MiniITX;0
+CASE0455;Phanteks NV9;272.99;ATX Full Tower;ATX;3
+CASE0456;Jonsbo TK-3;131;ATX Mid Tower;ATX;2
+CASE0457;Thermaltake View 270 Plus TG ARGB;89.99;ATX Mid Tower;ATX;2
+CASE0458;Lian Li Lancool II Mesh C RGB;239.95;ATX Mid Tower;ATX;3
+CASE0459;Fractal Design Pop Air;99.99;ATX Mid Tower;ATX;2
+CASE0460;Antec VSK4000E U3;98.69;ATX Mid Tower;ATX;5
+CASE0461;Jonsbo D31 MESH;87.99;MicroATX Mini Tower;MicroATX;1
+CASE0462;Montech HS02 Pro;119.9;ATX Mid Tower;ATX;2
+CASE0463;SAMA V40;79.99;ATX Mid Tower;ATX;3
+CASE0464;Fractal Design Pop Air;99.99;ATX Mid Tower;ATX;2
+CASE0465;Jonsbo C6 MAX;88.9;MicroATX Desktop;MicroATX;1
+CASE0466;Phanteks ECLIPSE G500A DRGB;141.99;ATX Mid Tower;ATX;2
+CASE0467;Thermaltake View 380 XL TG ARGB;89.99;ATX Mid Tower;ATX;1
+CASE0468;Fractal Design North XL RC;179.99;ATX Full Tower;ATX;2
+CASE0469;darkFlash DY470;87.51;ATX Mid Tower;ATX;2
+CASE0470;Thermaltake TR100;149.99;Mini ITX Desktop;MiniITX;0
+CASE0471;Gigabyte C301 GLASS;99.99;ATX Mid Tower;ATX;2
+CASE0472;Cooler Master Cosmos C700M;557.99;ATX Full Tower;ATX;4
+CASE0473;Thermaltake View 380 ARGB;99.99;ATX Mid Tower;ATX;1
+CASE0474;Corsair 6500X;199.99;ATX Mid Tower;ATX;2
+CASE0475;be quiet! Pure Base 500DX;181.99;ATX Mid Tower;ATX;2
+CASE0476;Montech Heritage;89.9;MicroATX Mid Tower;MicroATX;1
+CASE0477;Fractal Design Pop Air;99.99;ATX Mid Tower;ATX;2
+CASE0478;Fractal Design Torrent Nano RGB;155.22;Mini ITX Tower;MiniITX;1
+CASE0479;Cooler Master MasterCase H500;246.75;ATX Mid Tower;ATX;2
+CASE0480;be quiet! Dark Base 701;229.9;ATX Mid Tower;ATX;2
+CASE0481;Phanteks Enthoo Pro 2 Server Edition;221.98;ATX Full Tower;ATX;4
+CASE0482;Corsair 7000D AIRFLOW;289.99;ATX Full Tower;ATX;6
+CASE0483;HYTE Y40;129.99;ATX Mid Tower;ATX;1
+CASE0484;MSI MEG PROSPECT 700R;379.99;ATX Mid Tower;ATX;2
+CASE0485;Thermaltake The Tower 300 Matcha;105.99;MicroATX Mini Tower;MicroATX;3
+CASE0486;Zalman S2;58.98;ATX Mid Tower;ATX;2
+CASE0487;Fractal Design Torrent;204.99;ATX Mid Tower;ATX;2
+CASE0488;Phanteks NV7;201.38;ATX Full Tower;ATX;2
+CASE0489;GameMax M60;50.98;MicroATX Mid Tower;MicroATX;2
+CASE0490;Cooler Master MasterBox MB311L ARGB;140.38;MicroATX Mid Tower;MicroATX;2
+CASE0491;Fractal Design Epoch;109.99;ATX Mid Tower;ATX;2
+CASE0492;MSI MAG PANO 100L PZ;116.99;ATX Mid Tower;ATX;2
+CASE0493;Montech KING 95;183.73;ATX Mid Tower;ATX;5
+CASE0494;Cougar MX330;59.99;ATX Mid Tower;ATX;2
+CASE0495;Cooler Master NCORE 100 AIR;139.99;Mini ITX Tower;MiniITX;0
+CASE0496;Mars Gaming MC-S2;64.02;ATX Mid Tower;ATX;1
+CASE0497;Cooler Master QUBE 500 Flatpack Macaron Edition;99.99;ATX Mid Tower;ATX;4
+CASE0498;Geometric Future Model 5;134.9;ATX Mid Tower;ATX;2
+CASE0499;Thermaltake The Tower 600;189.99;ATX Mid Tower;ATX;1
+CASE0500;APNX Creator C1;99.99;ATX Mid Tower;ATX;3
+CASE0501;Corsair 2500X Bamboo;159.99;MicroATX Mini Tower;MicroATX;2
+CASE0502;Cougar MX330-G;59.99;ATX Mid Tower;ATX;2
+CASE0503;Lian Li SUP01;78.73;ATX Mid Tower;ATX;2
+CASE0504;Jonsbo C6;60;MicroATX Mini Tower;MicroATX;1
+CASE0505;SAMA 3509;64.99;ATX Mid Tower;ATX;2
+CASE0506;SSUPD Xhuttle;120;ATX Mid Tower;ATX;2
+CASE0507;be quiet! Light Base 900 FX;259.89;ATX Full Tower;ATX;1
+CASE0508;Fractal Design Meshify 3;154.99;ATX Mid Tower;ATX;2
+CASE0509;HYTE REVOLT 3;129.99;Mini ITX Tower;MiniITX;1
+CASE0510;Thermaltake View 200 TG ARGB;79.98;ATX Mid Tower;ATX;2
+CASE0511;Antec C8 ARGB;149.99;ATX Full Tower;ATX;2
+CASE0512;HYTE Y60;179.99;ATX Mid Tower;ATX;2
+CASE0513;iBuypower Slate 8 Mesh Pro ARGB;134.99;ATX Mid Tower;ATX;1
+CASE0514;Thermaltake AX700;404.98;ATX Full Tower;ATX;18
+CASE0515;NZXT H7 Elite (2023);199;ATX Mid Tower;ATX;2
+CASE0516;Jonsbo N4;119.99;MicroATX Desktop;MicroATX;6
+CASE0517;Thermaltake S200 TG ARGB;123.73;ATX Mid Tower;ATX;2
+CASE0518;Corsair Crystal Series 680X RGB;269.49;ATX Mid Tower;ATX;3
+CASE0519;Thermaltake The Tower 300;89.99;MicroATX Mini Tower;MicroATX;3
+CASE0520;Cooler Master MasterBox K501L;161.36;ATX Mid Tower;ATX;2
+CASE0521;Thermaltake View 270;69.87;ATX Mid Tower;ATX;2
+CASE0522;Apevia PRISM;79.98;MicroATX Mid Tower;MicroATX;2
+CASE0523;Thermaltake Level 20;1004.98;ATX Full Tower;ATX;8
+CASE0524;GAMDIAS NESO P1;124.99;ATX Full Tower;ATX;5
+CASE0525;Fractal Design Define 7 Dark;204.99;ATX Mid Tower;ATX;6
+CASE0526;Thermaltake The Tower 600;189.99;ATX Mid Tower;ATX;1
+CASE0527;Thermaltake The Tower 300 Bubble Pink;169.99;MicroATX Mini Tower;MicroATX;3
+CASE0528;be quiet! Pure Base 501;109.9;ATX Mid Tower;ATX;2
+CASE0529;Thermaltake The Tower 250;149.95;Mini ITX Tower;MiniITX;1
+CASE0530;Montech SKY TWO GX;79;ATX Mid Tower;ATX;2
+CASE0531;Phanteks Enthoo Pro 2 Server Edition;233.98;ATX Full Tower;ATX;4
+CASE0532;Vetroo AL900;79.98;ATX Mid Tower;ATX;0
+CASE0533;BitFenix Nova Mesh SE;69.9;ATX Mid Tower;ATX;2
+CASE0534;Asus TUF Gaming GT302 ARGB;312.7;ATX Mid Tower;ATX;2
+CASE0535;iBuypower Scale Mesh ARGB;119.99;ATX Mid Tower;ATX;1
+CASE0536;Corsair 6500D Airflow;150.1;ATX Mid Tower;ATX;2
+CASE0537;be quiet! Pure Base 501 LX;149.9;ATX Mid Tower;ATX;2
+CASE0538;Montech HS02 Pro;139.9;ATX Mid Tower;ATX;2
+CASE0539;Gigabyte C500 PANORAMIC STEALTH;259.57;ATX Mid Tower;ATX;2
+CASE0540;Cooler Master NR200P V3;139.99;Mini ITX Desktop;MiniITX;1
+CASE0541;Thermaltake The Tower 600;184.99;ATX Mid Tower;ATX;1
+CASE0542;Lian Li LANCOOL 216 RGB w/Controller;132.99;ATX Mid Tower;ATX;2
+CASE0543;Azza Sanctum;349.99;ATX Desktop;ATX;2
+CASE0544;Segotep T3 Aeolus;71.48;ATX Mid Tower;ATX;3
+CASE0545;GAMDIAS TALOS E3 WH;59.99;ATX Mid Tower;ATX;2
+CASE0546;MSI MAG PANO 100L PZ;129.99;ATX Mid Tower;ATX;2
+CASE0547;be quiet! Light Base 600 DX;152.85;ATX Mid Tower;ATX;1
+CASE0548;MSI MAG VAMPIRIC 100R;86.2;ATX Mid Tower;ATX;2
+CASE0549;Razer Tomahawk Mini-ITX;179.99;Mini ITX Tower;MiniITX;0
+CASE0550;Razer Tomahawk ATX;219.98;ATX Mid Tower;ATX;3
+CASE0551;Silverstone SG05-LITE;75.05;Mini ITX Desktop;MiniITX;1
+CASE0552;Rosewill Helium Flow;79.98;ATX Mid Tower;ATX;3
+CASE0553;Silverstone SETA D1;169.7;ATX Mid Tower;ATX;8
+CASE0554;Fractal Design North XL RC;194.99;ATX Full Tower;ATX;2
+CASE0555;Thermaltake Core P3 TG Pro;140.71;ATX Mid Tower;ATX;4
+CASE0556;Silverstone SUGO 15;181.04;Mini ITX Desktop;MiniITX;0
+CASE0557;Apevia PRISM;79.98;MicroATX Mid Tower;MicroATX;2
+CASE0558;Cooler Master Elite 500 ODD;134.13;ATX Mid Tower;ATX;2
+CASE0559;Thermaltake View 380 ARGB;114.99;ATX Mid Tower;ATX;1
+CASE0560;SAMA V40;79.99;ATX Mid Tower;ATX;3
+CASE0561;MSI MPG GUNGNIR 300R AIRFLOW;155.99;ATX Mid Tower;ATX;2
+CASE0562;Cooler Master Elite 301;78.59;MicroATX Mid Tower;MicroATX;1
+CASE0563;Cooler Master MasterBox 600;100.99;ATX Mid Tower;ATX;2
+CASE0564;Fractal Design Meshify 2 Mini;204;MicroATX Mid Tower;MicroATX;2
+CASE0565;Fractal Design Meshify 3 Ambience Pro RGB;239.99;ATX Mid Tower;ATX;2
+CASE0566;GameMax F45;60.99;ATX Mid Tower;ATX;2
+CASE0567;Antec Performance 1 M;194.99;Mini ITX Desktop;MiniITX;0
+CASE0568;Corsair iCUE 5000X RGB;214.99;ATX Mid Tower;ATX;2
+CASE0569;MSI MPG Sekira 500G;1050;ATX Mid Tower;ATX;6
+CASE0570;HYTE Persona 3 Reload Y70;259.99;ATX Mid Tower;ATX;2
+CASE0571;Fractal Design Meshify 3;159.99;ATX Mid Tower;ATX;2
+CASE0572;SSUPD Xhuttle;120;ATX Mid Tower;ATX;2
+CASE0573;be quiet! Dark Base Pro 901;299.89;ATX Full Tower;ATX;2
+CASE0574;Thermaltake Ceres 330 ARGB;68.99;ATX Mid Tower;ATX;1
+CASE0575;Lian Li LANCOOL 205 Mesh C;117.99;ATX Mid Tower;ATX;2
+CASE0576;be quiet! Pure Base 600;119.9;ATX Mid Tower;ATX;3
+CASE0577;Montech KING 95 PRO;169;ATX Mid Tower;ATX;5
+CASE0578;Cooler Master HAF 700;299.99;ATX Full Tower;ATX;9
+CASE0579;MSI MPG VELOX 100P AIRFLOW;292.33;ATX Mid Tower;ATX;2
+CASE0580;Thermaltake The Tower 600;189.99;ATX Mid Tower;ATX;1
+CASE0581;Asus TUF Gaming GT501;169.99;ATX Mid Tower;ATX;4
+CASE0582;Cooler Master HAF 500;98.08;ATX Mid Tower;ATX;2
+CASE0583;be quiet! Light Base 900 DX;214.9;ATX Full Tower;ATX;1
+CASE0584;Azza Spectra;59.99;ATX Mid Tower;ATX;2
+CASE0585;Vetroo AL900;79.98;ATX Mid Tower;ATX;0
+CASE0586;Silverstone FARA 515XR;79.59;ATX Mid Tower;ATX;2
+CASE0587;RAIJINTEK OPHION EVO;69.9;Mini ITX Desktop;MiniITX;1
+CASE0588;Corsair iCUE 5000T RGB;239.99;ATX Mid Tower;ATX;2
+CASE0589;Thermaltake The Tower 300;134.99;MicroATX Mini Tower;MicroATX;3
+CASE0590;Aerocool Bolt;82.79;ATX Mid Tower;ATX;2
+CASE0591;Jonsbo TK-2 2.0;162;ATX Mid Tower;ATX;1
+CASE0592;Thermaltake View 380 XL TG ARGB;79;ATX Mid Tower;ATX;1
+CASE0593;APNX Creator C1;99.99;ATX Mid Tower;ATX;3
+CASE0594;Thermaltake The Tower 600;169.99;ATX Mid Tower;ATX;1
+CASE0595;Cooler Master MasterBox MB320L ARGB;84.99;MicroATX Mini Tower;MicroATX;2
+CASE0596;Antec DF600 FLUX;104.99;ATX Mid Tower;ATX;3
+CASE0597;Thermaltake The Tower 300 Hydrangea;153.99;MicroATX Mini Tower;MicroATX;3
+CASE0598;GAMDIAS ATLAS M1;84.99;ATX Mid Tower;ATX;1
+CASE0599;Silverstone PS16B;75.15;MicroATX Mini Tower;MicroATX;3
+CASE0600;Cooler Master TD300 Mesh;84.99;MicroATX Mini Tower;MicroATX;2
+CASE0601;Cooler Master MasterCase H500M;462.49;ATX Mid Tower;ATX;2
+CASE0602;Antec DF700 FLUX;148.98;ATX Mid Tower;ATX;3
+CASE0603;Antec C7 ARGB;173.49;ATX Mid Tower;ATX;2
+CASE0604;Montech Heritage PRO;109.9;MicroATX Mid Tower;MicroATX;1
+CASE0605;Corsair 2500X Obsidian;159.99;MicroATX Mini Tower;MicroATX;2
+CASE0606;Cougar MX330-G Pro;68.09;ATX Mid Tower;ATX;2
+CASE0607;Apevia Destiny Flow;75.98;ATX Mid Tower;ATX;2
+CASE0608;Asus ProArt PA602 Wood Edition;500.94;ATX Mid Tower;ATX;4
+CASE0609;MSI MPG VELOX 100R;139.99;ATX Mid Tower;ATX;2
+CASE0610;Montech HS01 PRO;114.9;ATX Mid Tower;ATX;2
+CASE0611;PC Cooler I100 PRO MESH;101.69;Mini ITX Desktop;MiniITX;1
+CASE0612;Silverstone MILO 11;92.77;MicroATX Desktop;MicroATX;1
+CASE0613;Silverstone SG13 V2;74.13;Mini ITX Tower;MiniITX;1
+CASE0614;Zalman Z7 NEO;69.98;ATX Mid Tower;ATX;2
+CASE0615;iBuypower Slate 9 Mesh;124.99;ATX Mid Tower;ATX;1
+CASE0616;ENDORFY Ventum 200;93.74;ATX Mid Tower;ATX;1
+CASE0617;Phanteks XT PRO;119.98;ATX Mid Tower;ATX;2
+CASE0618;Silverstone RM52;533.01;ATX Full Tower;ATX;2
+CASE0619;be quiet! Pure Base 500;92.9;ATX Mid Tower;ATX;2
+CASE0620;GAMDIAS ATHENA M3;82.43;ATX Mid Tower;ATX;2
+CASE0621;Fractal Design Torrent RGB;229.99;ATX Mid Tower;ATX;2
+CASE0622;Thermaltake View 170 ARGB;84.98;MicroATX Mini Tower;MicroATX;1
+CASE0623;Vetroo AL800;59.99;ATX Mid Tower;ATX;2
+CASE0624;Corsair 3500X CALL OF DUTY BLACK OPS 6 EDITION;99.99;ATX Mid Tower;ATX;2
+CASE0625;Fractal Design Meshify 3 XL RGB;189.99;ATX Full Tower;ATX;2
+CASE0626;Apevia Prism Elite;109.99;ATX Mid Tower;ATX;2
+CASE0627;be quiet! Pure Base 501 DX;129.9;ATX Mid Tower;ATX;2
+CASE0628;Cougar Duoface Pro RGB;125.91;ATX Mid Tower;ATX;2
+CASE0629;Silverstone FARA 515XR;69.98;ATX Mid Tower;ATX;2
+CASE0630;Silverstone Sugo 16;95.5;Mini ITX Tower;MiniITX;1
+CASE0631;Montech KING 95 PRO;169;ATX Mid Tower;ATX;5
+CASE0632;Thermaltake View 71 TG RGB;219.99;ATX Full Tower;ATX;4
+CASE0633;HYTE Gundam Wing Y70 Touch Infinite;499.99;ATX Mid Tower;ATX;2
+CASE0634;Fractal Design Epoch;109.99;ATX Mid Tower;ATX;2
+CASE0635;Jonsbo BO400;315;ATX Mid Tower;ATX;4
+CASE0636;Jonsbo N10;61.99;Mini ITX Tower;MiniITX;0
+CASE0637;Silverstone CS382;259.61;ATX Mid Tower;ATX;1
+CASE0638;MSI MPG GUNGNIR 110R;119.99;ATX Mid Tower;ATX;2
+CASE0639;Thermaltake View 380 ARGB;114.99;ATX Mid Tower;ATX;1
+CASE0640;ENDORFY ARX 500 ARGB;114;ATX Mid Tower;ATX;1
+CASE0641;iBuypower Element 9 PRO;134.99;ATX Mid Tower;ATX;2
+CASE0642;Fractal Design Meshify 3 XL Ambience Pro RGB;274.99;ATX Full Tower;ATX;2
+CASE0643;Silverstone RM42-502;425.16;ATX Mid Tower;ATX;0
+CASE0644;Thermaltake S200 TG ARGB;136.84;ATX Mid Tower;ATX;2
+CASE0645;Corsair Crystal Series 680X RGB;164.99;ATX Mid Tower;ATX;3
+CASE0646;Thermaltake The Tower 600;186.99;ATX Mid Tower;ATX;1
+CASE0647;Silverstone SETA H2;184.17;ATX Full Tower;ATX;12
+CASE0648;DIYPC Rainbow-Flash-F4;65.98;ATX Mid Tower;ATX;2
+CASE0649;Geometric Future Model 5;149.9;ATX Mid Tower;ATX;2
+CASE0650;Thermaltake Core P3;151.77;ATX Mid Tower;ATX;2
+CASE0651;NZXT H7 Flow RGB (2023);168.99;ATX Mid Tower;ATX;2
+CASE0652;Vetroo M05;64.98;MicroATX Mid Tower;MicroATX;2
+CASE0653;be quiet! Pure Base 501 Airflow;94.99;ATX Mid Tower;ATX;2
+CASE0654;Silverstone PS15;59.99;MicroATX Mid Tower;MicroATX;1
+CASE0655;GAMDIAS Talos M3 Mesh;84.99;ATX Mid Tower;ATX;2
+CASE0656;Corsair iCUE 5000X RGB QL Edition;209.99;ATX Mid Tower;ATX;2
+CASE0657;Fractal Design Epoch RGB;129.99;ATX Mid Tower;ATX;2
+CASE0658;Asus TUF Gaming GT502 Horizon;194.91;ATX Mid Tower;ATX;4
+CASE0659;Cooler Master Silencio S600;143.57;ATX Mid Tower;ATX;4
+CASE0660;Thermaltake The Tower 200;104.98;Mini ITX Tower;MiniITX;2
+CASE0661;Thermaltake Divider 370 TG ARGB;150.99;ATX Mid Tower;ATX;2
+CASE0662;Thermaltake View 71 TG Snow;224.98;ATX Full Tower;ATX;4
+CASE0663;Thermaltake CTE E550;169.95;ATX Mid Tower;ATX;3
+CASE0664;Montech SKY TWO;135.97;ATX Mid Tower;ATX;2
+CASE0665;BGears b-Voguish;58.99;ATX Mid Tower;ATX;2
+CASE0666;Cooler Master MasterFrame 600;179.99;ATX Mid Tower;ATX;2
+CASE0667;GameMax Vista A;79.99;ATX Mid Tower;ATX;2
+CASE0668;GAMDIAS Talos M3 Mesh;99.06;ATX Mid Tower;ATX;2
+CASE0669;be quiet! Silent Base 802;192.48;ATX Mid Tower;ATX;3
+CASE0670;ENDORFY ARX 500 Air;103.5;ATX Mid Tower;ATX;1
+CASE0671;Corsair Crystal 280X RGB;239.99;MicroATX Mid Tower;MicroATX;2
+CASE0672;Thermaltake CTE C750 ARGB;184.98;ATX Full Tower;ATX;7
+CASE0673;Thermaltake AX700;399.99;ATX Full Tower;ATX;18
+CASE0674;NZXT H7 Flow RGB (2023);159.99;ATX Mid Tower;ATX;2
+CASE0675;Thermaltake View 380 XL TG ARGB;84.99;ATX Mid Tower;ATX;1
+CASE0676;Silverstone SG13;75.81;Mini ITX Tower;MiniITX;1
+CASE0677;GAMDIAS NESO P1;150.99;ATX Full Tower;ATX;5
+CASE0678;Lian Li V3000 PLUS White GGF Edition;494.99;ATX Full Tower;ATX;8
+CASE0679;Apevia Genesis-BK;74.98;ATX Mid Tower;ATX;3
+CASE0680;Thermaltake Core P3 TG Pro Snow;129.99;ATX Mid Tower;ATX;4
+CASE0681;Antec CX700 RGB ELITE;96.61;ATX Mid Tower;ATX;2
+CASE0682;Montech HS02;95.9;ATX Mid Tower;ATX;2
+CASE0683;Thermaltake The Tower 300 Bumblebee;104.99;MicroATX Mini Tower;MicroATX;3
+CASE0684;Anidees AI CRYSTAL XL PRO LITE;309.89;ATX Full Tower;ATX;0
+CASE0685;Corsair iCUE 4000D RGB Airflow QL Edition;149.99;ATX Mid Tower;ATX;2
+CASE0686;darkFlash L280;143.22;ATX Mid Tower;ATX;2
+CASE0687;HYTE Y70 Silver Wolf;299.99;ATX Mid Tower;ATX;2
+CASE0688;PC Cooler C3 T500 ARGB;119.99;ATX Mid Tower;ATX;2
+CASE0689;Thermaltake S300 Tempered Glass Snow Edition;83.99;ATX Mid Tower;ATX;2
+CASE0690;Silverstone CS351;189.99;MicroATX Desktop;MicroATX;2
+CASE0691;Thermaltake The Tower 200;104.98;Mini ITX Tower;MiniITX;2
+CASE0692;Thermaltake Ceres 300 TG ARGB;119.98;ATX Mid Tower;ATX;1
+CASE0693;Antec VSK 3000 Elite;113.43;MicroATX Mini Tower;MicroATX;4
+CASE0694;be quiet! Pure Base 500;99.9;ATX Mid Tower;ATX;2
+CASE0695;Corsair iCUE 5000T LX RGB;339.99;ATX Mid Tower;ATX;2
+CASE0696;Thermaltake V250 TG ARGB;134.96;ATX Mid Tower;ATX;2
+CASE0697;ADATA XPG INVADER X;169;ATX Mid Tower;ATX;3
+CASE0698;Antec P20C;79.99;ATX Mid Tower;ATX;2
+CASE0699;Fractal Design Pop XL Silent;536.73;ATX Full Tower;ATX;3
+CASE0700;Thermaltake The Tower 300;169.99;MicroATX Mini Tower;MicroATX;3
+CASE0701;Lian Li LANCOOL 206;169.99;ATX Mid Tower;ATX;3
+CASE0702;Thermaltake The Tower 250;149.99;Mini ITX Tower;MiniITX;1
+CASE0703;Thermaltake CTE C700 Air;134.98;ATX Mid Tower;ATX;7
+CASE0704;ENDORFY Signum 300 Air;130.61;ATX Mid Tower;ATX;2
+CASE0705;Fractal Design Pop Air;154.62;ATX Mid Tower;ATX;2
+CASE0706;Chieftec Hunter;111.29;ATX Mid Tower;ATX;2
+CASE0707;Corsair 4000D Airflow Teak;117.5;ATX Mid Tower;ATX;2
+CASE0708;MSI MPG GUNGNIR 300P AIRFLOW;361.98;ATX Mid Tower;ATX;2
+CASE0709;Thermaltake The Tower 250;149.95;Mini ITX Tower;MiniITX;1
+CASE0710;iBuypower Element 9;114.99;ATX Mid Tower;ATX;2
+CASE0711;Antec C7 ARGB;181.99;ATX Mid Tower;ATX;2
+CASE0712;Thermaltake Level 20 RS ARGB;89.98;ATX Mid Tower;ATX;3
+CASE0713;Jonsbo TK-2 2.0;162;ATX Mid Tower;ATX;1
+CASE0714;Fractal Design Meshify 2 Compact Lite RGB;321.05;ATX Mid Tower;ATX;2
+CASE0715;GAMDIAS ARGUS E4 ELITE;61.47;ATX Mid Tower;ATX;2
+CASE0716;Rosewill Helium Flow;79.98;ATX Mid Tower;ATX;3
+CASE0717;Vetroo AL800;64.98;ATX Mid Tower;ATX;2
+CASE0718;Asus ProArt PA401 Wood Edition;273.96;ATX Mid Tower;ATX;2
+CASE0719;Lian Li LANCOOL 205 Mesh;195;ATX Mid Tower;ATX;2
+CASE0720;Montech HS01;89.9;ATX Mid Tower;ATX;2
+CASE0721;GAMDIAS ATLAS E1;84.84;ATX Mid Tower;ATX;1
+CASE0722;Phanteks Eclipse P600S;158.98;ATX Mid Tower;ATX;4
+CASE0723;Chieftec APEX;178.78;ATX Mid Tower;ATX;2
+CASE0724;Silverstone FARA 313 Type-C;78.59;MicroATX Mid Tower;MicroATX;3
+CASE0725;Geometric Future Model 5;149.9;ATX Mid Tower;ATX;2
+CASE0726;Asiahorse Perseus;179.99;ATX Mid Tower;ATX;2
+CASE0727;HYTE Persona 3 Reload Y60;229.99;ATX Mid Tower;ATX;2
+CASE0728;Silverstone FARA H1M;79.95;MicroATX Mini Tower;MicroATX;2
+CASE0729;Geometric Future Model 5 Fanless;109.9;ATX Mid Tower;ATX;2
+CASE0730;Thermaltake Ceres 300 TG ARGB;99.99;ATX Mid Tower;ATX;1
+CASE0731;Thermaltake AX700;404.98;ATX Full Tower;ATX;18
+CASE0732;Thermaltake The Tower 200 Bumblebee;104.98;Mini ITX Tower;MiniITX;2
+CASE0733;Antec CX600M Trio ARGB;111.84;MicroATX Mini Tower;MicroATX;1
+CASE0734;Cooler Master MasterCase H500 ARGB;246.75;ATX Mid Tower;ATX;2
+CASE0735;Montech Heritage;89.9;MicroATX Mid Tower;MicroATX;1
+CASE0736;Antec CX600M Trio ARGB;185.73;MicroATX Mini Tower;MicroATX;1
+CASE0737;Azza Aero;109.99;ATX Mid Tower;ATX;2
+CASE0738;ADATA XPG INVADER;84.93;ATX Mid Tower;ATX;2
+CASE0739;Thermaltake The Tower 600;185.99;ATX Mid Tower;ATX;1
+CASE0740;Antec P20CE;172.61;ATX Mid Tower;ATX;2
+CASE0741;Thermaltake View 200 TG ARGB;84.98;ATX Mid Tower;ATX;2
+CASE0742;PC Cooler C3 T500 ARGB;168.56;ATX Mid Tower;ATX;2
+CASE0743;Silverstone FARA 513 Type-C;98.31;ATX Mid Tower;ATX;2
+CASE0744;Silverstone SG13 V2;75.3;Mini ITX Tower;MiniITX;1
+CASE0745;Antec Performance 1 M;214.99;Mini ITX Desktop;MiniITX;0
+CASE0746;Thermaltake CTE T500 Air;134.98;ATX Full Tower;ATX;4
+CASE0747;Silverstone SUGO 17;212.48;MicroATX Desktop;MicroATX;1
+CASE0748;Thermaltake View 51 Snow ARGB Edition;214.6;ATX Full Tower;ATX;2
+CASE0749;Thermaltake The Tower 100;128.99;Mini ITX Tower;MiniITX;2
+CASE0750;iBuypower Snowblind S;199.99;ATX Mid Tower;ATX;2
+CASE0751;G.Skill LT1;69.98;MicroATX Mini Tower;MicroATX;1
+CASE0752;Silverstone RVZ03;141.04;Mini ITX Desktop;MiniITX;0
+CASE0753;Corsair 5000T;244.99;ATX Mid Tower;ATX;2
+CASE0754;Thermaltake The Tower 300;169.99;MicroATX Mini Tower;MicroATX;3
+CASE0755;MagniumGear NEO QUBE 2 Infinity Mirror;106.98;ATX Mid Tower;ATX;2
+CASE0756;TRYX LUCA L70;249.99;ATX Mid Tower;ATX;0
+CASE0757;Geometric Future Model 5;134.9;ATX Mid Tower;ATX;2
+CASE0758;ENDORFY Regnum 400 Air;151.28;ATX Mid Tower;ATX;2
+CASE0759;Jonsbo MOD-3;325.31;ATX Mid Tower;ATX;1
+CASE0760;BGears b-Optillusion;59.99;ATX Mid Tower;ATX;1
+CASE0761;Thermaltake Ceres 350 MX;129.71;ATX Mid Tower;ATX;1
+CASE0762;Thermaltake CTE T500;110.49;ATX Full Tower;ATX;4
+CASE0763;Silverstone FARA 514X;108.69;ATX Mid Tower;ATX;2
+CASE0764;Thermaltake The Tower 250;154.98;Mini ITX Tower;MiniITX;1
+CASE0765;Thermaltake Ceres 330 ARGB;64.99;ATX Mid Tower;ATX;1
+CASE0766;Silverstone Sugo SG11;131.62;MicroATX Mini Tower;MicroATX;3
+CASE0767;GAMDIAS ATLAS E1;84.84;ATX Mid Tower;ATX;1
+CASE0768;Thermaltake CTE C700 TG ARGB;154.93;ATX Mid Tower;ATX;7
+CASE0769;Cooler Master MasterBox MB600L V2;186;ATX Mid Tower;ATX;2
+CASE0770;Corsair Crystal 280X RGB;239.99;MicroATX Mid Tower;MicroATX;2
+CASE0771;FSP Group CUT593P;109.99;ATX Full Tower;ATX;3
+CASE0772;Asiahorse Perseus;179.99;ATX Mid Tower;ATX;2
+CASE0773;Thermaltake The Tower 300;153.99;MicroATX Mini Tower;MicroATX;3
+CASE0774;In Win 101;119.2;ATX Mid Tower;ATX;2
+CASE0775;ADATA XPG INVADER X;169;ATX Mid Tower;ATX;3
+CASE0776;Apevia Prodigy;74.98;MicroATX Mini Tower;MicroATX;2
+CASE0777;Thermaltake The Tower 600;189.99;ATX Mid Tower;ATX;1
+CASE0778;Azza Spectra;64.98;ATX Mid Tower;ATX;2
+CASE0779;Fractal Design Meshify 3 XL RGB;209.99;ATX Full Tower;ATX;2
+CASE0780;Raidmax X921 MESHIAN;69.98;ATX Mid Tower;ATX;2
+CASE0781;Thermaltake CTE E600;154.98;ATX Mid Tower;ATX;2
+CASE0782;Azza Celesta 340F;67.98;ATX Mid Tower;ATX;2
+CASE0783;Fractal Design Meshify 3;159.99;ATX Mid Tower;ATX;2
+CASE0784;be quiet! Shadow Base 800 FX;239.89;ATX Mid Tower;ATX;2
+CASE0785;Antec P10C;113.64;ATX Mid Tower;ATX;3
+CASE0786;Zalman Z10 DUO;99.99;ATX Mid Tower;ATX;2
+CASE0787;GAMDIAS NESO P1;165.99;ATX Full Tower;ATX;5
+CASE0788;SHARKOON Rebel C50;459.39;ATX Mid Tower;ATX;3
+CASE0789;Apevia Genesis Pro;79.98;ATX Mid Tower;ATX;3
+CASE0790;Fractal Design Meshify 2 Compact RGB;273.63;ATX Mid Tower;ATX;2
+CASE0791;Thermaltake The Tower 200;104.98;Mini ITX Tower;MiniITX;2
+CASE0792;darkFlash L280;125.99;ATX Mid Tower;ATX;2
+CASE0793;Montech HS02;95.9;ATX Mid Tower;ATX;2
+CASE0794;Streacom DA2 V2;259;Mini ITX Desktop;MiniITX;0
+CASE0795;Silverstone SUGO 15;160.08;Mini ITX Desktop;MiniITX;0
+CASE0796;Vetroo AL800;64.98;ATX Mid Tower;ATX;2
+CASE0797;Corsair iCUE 5000T RGB;239.99;ATX Mid Tower;ATX;2
+CASE0798;Cooler Master MasterFrame 700;191.99;ATX Full Tower;ATX;4
+CASE0799;Corsair 2500X Satin;159.99;MicroATX Mini Tower;MicroATX;2
+CASE0800;Vetroo M05;64.98;MicroATX Mid Tower;MicroATX;2
+CASE0801;Thermaltake CTE E550;166.99;ATX Mid Tower;ATX;3
+CASE0802;HYTE Y60 Ouro Kronii;280;ATX Mid Tower;ATX;2
+CASE0803;Thermaltake CTE E550;169.95;ATX Mid Tower;ATX;3
+CASE0804;Chieftec CI-01B-OP;184.88;MicroATX Desktop;MicroATX;2
+CASE0805;In Win A3;69.56;MicroATX Mini Tower;MicroATX;2
+CASE0806;SHARKOON QB ONE;159.76;Mini ITX Desktop;MiniITX;2
+CASE0807;Antec Performance 1 FT;305.87;ATX Full Tower;ATX;2
+CASE0808;Thermaltake Core P6;187.9;ATX Mid Tower;ATX;4
+CASE0809;Fractal Design Meshify 2 Lite;466.15;ATX Mid Tower;ATX;2
+CASE0810;Fractal Design Epoch RGB;129.99;ATX Mid Tower;ATX;2
+CASE0811;Corsair 6500X;199.99;ATX Mid Tower;ATX;2
+CASE0812;Silverstone SETA A2;199.99;ATX Mid Tower;ATX;11
+CASE0813;HYTE Watson Amelia Y40;279.99;ATX Mid Tower;ATX;1
+CASE0814;NZXT H7 Elite (2022);199.99;ATX Mid Tower;ATX;2
+CASE0815;Montech HS01;89.9;ATX Mid Tower;ATX;2
+CASE0816;Azza Pyramid Mesh;419.99;ATX Mid Tower;ATX;1
+CASE0817;HYTE Mori Calliope Y40;349.99;ATX Mid Tower;ATX;1
+CASE0818;Azza Legionaire 470;109.99;ATX Mid Tower;ATX;2
+CASE0819;In Win A5;105;ATX Mid Tower;ATX;2
+CASE0820;ADATA XPG Battlecruiser II;179.99;ATX Mid Tower;ATX;5
+CASE0821;be quiet! Silent Base 601;184.35;ATX Mid Tower;ATX;3
+CASE0822;be quiet! Pure Base 501 Airflow;114.9;ATX Mid Tower;ATX;2
+CASE0823;GAMDIAS MARS E2;79.99;MicroATX Mid Tower;MicroATX;2
+CASE0824;Thermaltake Ceres 350 MX;144.98;ATX Mid Tower;ATX;1
+CASE0825;Cooler Master Silencio S400;356.98;MicroATX Mini Tower;MicroATX;4
+CASE0826;Aerocool Cipher;186;ATX Mid Tower;ATX;12
+CASE0827;Mars Gaming MC-CORE;103.8;MicroATX Mid Tower;MicroATX;3
+CASE0828;Azza Elise;69.98;MicroATX Mid Tower;MicroATX;2
+CASE0829;Thermaltake CTE T500;154.98;ATX Full Tower;ATX;4
+CASE0830;Silverstone TJ08B-E;155.97;MicroATX Mini Tower;MicroATX;4
+CASE0831;Silverstone CS380;253.2;ATX Mid Tower;ATX;8
+CASE0832;Silverstone FARA H1M;72.89;MicroATX Mini Tower;MicroATX;2
+CASE0833;Montech HS01 PRO;114.9;ATX Mid Tower;ATX;2
+CASE0834;darkFlash J11;79.98;ATX Mid Tower;ATX;2
+CASE0835;Gigabyte AORUS C400;329.02;ATX Mid Tower;ATX;2
+CASE0836;be quiet! Shadow Base 800 DX;147.9;ATX Mid Tower;ATX;2
+CASE0837;NZXT H710i;191.65;ATX Mid Tower;ATX;4
+CASE0838;Lian Li LL01;154.99;ATX Mid Tower;ATX;2
+CASE0839;Thermaltake Versa H24;161;ATX Mid Tower;ATX;3
+CASE0840;Azza Cube 802 RGB;379.99;ATX Mid Tower;ATX;1
+CASE0841;RAIJINTEK Metis Plus;74.9;Mini ITX Tower;MiniITX;2
+CASE0842;Silverstone DS380B;221.99;Mini ITX Tower;MiniITX;0
+CASE0843;Silverstone FARA 512Z;94.46;ATX Mid Tower;ATX;2
+CASE0844;Thermaltake Ceres 350 MX;139.99;ATX Mid Tower;ATX;1
+CASE0845;Silverstone FARA R1 PRO;91.99;ATX Mid Tower;ATX;1
+CASE0846;Geometric Future Model 5 Vent;149.9;ATX Mid Tower;ATX;2
+CASE0847;In Win F5;149;ATX Full Tower;ATX;2
+CASE0848;Thermaltake View 71 TG;199.99;ATX Full Tower;ATX;4
+CASE0849;iBuypower Element 9 PRO;134.99;ATX Mid Tower;ATX;2
+CASE0850;Aerocool Prism V1;75.26;ATX Mid Tower;ATX;2
+CASE0851;Geometric Future Model 5 Vent;149.9;ATX Mid Tower;ATX;2
+CASE0852;In Win ModFree Deluxe;269;ATX Full Tower;ATX;1
+CASE0853;Apevia Prism Elite;105.99;ATX Mid Tower;ATX;2
+CASE0854;Rosewill Helium Flow RGB;89.99;ATX Mid Tower;ATX;3
+CASE0855;Cooler Master MasterBox MB400L with ODD;71.06;MicroATX Mini Tower;MicroATX;2
+CASE0856;Cooler Master Elite 302;81.03;MicroATX Mini Tower;MicroATX;1
+CASE0857;Silverstone ALTA G1M;171.13;MicroATX Mid Tower;MicroATX;4
+CASE0858;ADATA XPG STARKER AIR;89.99;ATX Mid Tower;ATX;2
+CASE0859;Apevia Prism Elite;105.99;ATX Mid Tower;ATX;2
+CASE0860;Thermaltake CTE C750 ARGB;184.98;ATX Full Tower;ATX;7
+CASE0861;be quiet! Dark Base 701;239.9;ATX Mid Tower;ATX;2
+CASE0862;Apevia Genesis Pro;79.98;ATX Mid Tower;ATX;3
+CASE0863;G.Skill Z5i;139.99;Mini ITX Tower;MiniITX;1
+CASE0864;Silverstone Precision PS15 RGB;73.15;MicroATX Mid Tower;MicroATX;1
+CASE0865;Silverstone CS381B;457.99;MicroATX Desktop;MicroATX;0
+CASE0866;Thermaltake H570 TG ARGB;124.98;ATX Mid Tower;ATX;2
+CASE0867;Thermaltake The Tower 250;132.49;Mini ITX Tower;MiniITX;1
+CASE0868;Cougar Gemini M;159.43;MicroATX Mini Tower;MicroATX;2
+CASE0869;Azza Pyramid Mini 806;339.99;Mini ITX Tower;MiniITX;0
+CASE0870;Aerocool Cronus;119.91;ATX Mid Tower;ATX;3
+CASE0871;iBuypower Element 9;114.99;ATX Mid Tower;ATX;2
+CASE0872;Silverstone FTZ01;182.65;Mini ITX Desktop;MiniITX;1
+CASE0873;BGears b-Voguish RGB;83.99;ATX Mid Tower;ATX;2
+CASE0874;Chieftec CN-01B-OP;94.15;Mini ITX Desktop;MiniITX;3
+CASE0875;Cooler Master MasterCase H100;171;Mini ITX Desktop;MiniITX;1
+CASE0876;Corsair 5000T;244.99;ATX Mid Tower;ATX;2
+CASE0877;Thermaltake CTE C700 Air;134.98;ATX Mid Tower;ATX;7
+CASE0878;Silverstone SG13;74.27;Mini ITX Tower;MiniITX;1
+CASE0879;YEYIAN Mirage X;280.45;ATX Full Tower;ATX;1
+CASE0880;Rosewill Helium Flow RGB;89.99;ATX Mid Tower;ATX;3
+CASE0881;be quiet! Pure Base 501 DX;139.9;ATX Mid Tower;ATX;2
+CASE0882;Streacom DA2;288.86;Mini ITX Desktop;MiniITX;3
+CASE0883;Fractal Design Core 1000;77.27;MicroATX Mini Tower;MicroATX;2
+CASE0884;Thermaltake Ceres 500;109.66;ATX Mid Tower;ATX;2
+CASE0885;Asus A23 PLUS;129;MicroATX Mid Tower;MicroATX;2
+CASE0886;NZXT H510i All Might;249.99;ATX Mid Tower;ATX;2
+CASE0887;ADATA XPG Battlecruiser;160;ATX Mid Tower;ATX;2
+CASE0888;Geometric Future Model 6;99.9;ATX Mid Tower;ATX;4
+CASE0889;Thermaltake Divider 300 TG;79.98;ATX Mid Tower;ATX;2
+CASE0890;ADATA XPG DEFENDER;106.84;ATX Mid Tower;ATX;2
+CASE0891;TRYX LUCA L70;249.99;ATX Mid Tower;ATX;0
+CASE0892;MSI MAG PANO 120R PZ;235.4;ATX Mid Tower;ATX;2
+CASE0893;Silverstone ALTA G1M;183.71;MicroATX Mid Tower;MicroATX;4
+CASE0894;Rosewill Zircon I;189.99;ATX Mid Tower;ATX;2
+CASE0895;Antec GX700;208.44;ATX Mid Tower;ATX;5
+CASE0896;Antec P10 FLUX;106.99;ATX Mid Tower;ATX;3
+CASE0897;Thermaltake CTE E660 MX;184.98;ATX Mid Tower;ATX;3
+CASE0898;BGears ‎b-BlackWidow-RGB;85.47;ATX Mid Tower;ATX;2
+CASE0899;Chieftec UK-02B-OP;155.09;ATX Mid Tower;ATX;2
+CASE0900;Thermaltake Ceres 350 MX;144.98;ATX Mid Tower;ATX;1
+CASE0901;Apevia Destiny Pro;81.99;ATX Mid Tower;ATX;2
+CASE0902;Thermaltake Ceres 350 MX;119.99;ATX Mid Tower;ATX;1
+CASE0903;Silverstone PS15;74.56;MicroATX Mid Tower;MicroATX;1
+CASE0904;Silverstone FARA 511Z;103.99;ATX Mid Tower;ATX;2
+CASE0905;Streacom DA2 V2;259.99;Mini ITX Desktop;MiniITX;0
+CASE0906;HYTE Y60 Hakos Baelz;280;ATX Mid Tower;ATX;2
+CASE0907;Geometric Future Model 5 Vent Fanless;109.9;ATX Mid Tower;ATX;2
+CASE0908;ADATA XPG DEFENDER;96.74;ATX Mid Tower;ATX;2
+CASE0909;Thermaltake Divider 200 TG Air Snow;149.96;MicroATX Mini Tower;MicroATX;3
+CASE0910;Silverstone FARA H1M PRO;91.97;MicroATX Mini Tower;MicroATX;2
+CASE0911;In Win IW-MS04;148.86;Mini ITX Desktop;MiniITX;4
+CASE0912;Silverstone PM02-G;158.71;ATX Mid Tower;ATX;3
+CASE0913;Thermaltake CTE C700 TG ARGB;110.49;ATX Mid Tower;ATX;7
+CASE0914;RAIJINTEK Ponos Ultra MS4;79.98;ATX Mid Tower;ATX;2
+CASE0915;Silverstone SUGO 17;216.37;MicroATX Desktop;MicroATX;1
+CASE0916;Thermaltake The Tower 300;159.99;MicroATX Mini Tower;MicroATX;3
+CASE0917;Silverstone PS15 PRO;192.49;MicroATX Mid Tower;MicroATX;1
+CASE0918;Cougar MX330-F;86.84;ATX Mid Tower;ATX;2
+CASE0919;Asus TUF Gaming GT301;229.99;ATX Mid Tower;ATX;2
+CASE0920;SHARKOON Rebel C50 RGB;481.35;ATX Mid Tower;ATX;3
+CASE0921;Cougar Duoface RGB;122;ATX Mid Tower;ATX;2
+CASE0922;Montech SKY ONE LITE;119.95;ATX Mid Tower;ATX;2
+CASE0923;be quiet! Pure Base 501 LX;154.9;ATX Mid Tower;ATX;2
+CASE0924;SHARKOON VS9 RGB;342.8;ATX Mid Tower;ATX;2
+CASE0925;Aerocool Menace Saturn RGB;88.11;ATX Mid Tower;ATX;2
+CASE0926;Thermaltake Versa H15;192;MicroATX Mid Tower;MicroATX;3
+CASE0927;RAIJINTEK METIS EVO TGS;81.23;Mini ITX Desktop;MiniITX;2
+CASE0928;RAIJINTEK Ponos Ultra TG4;88.99;ATX Mid Tower;ATX;2
+CASE0929;GameMax N80;116.99;ATX Mid Tower;ATX;1
+CASE0930;Cooler Master MasterFrame 600;291.97;ATX Mid Tower;ATX;2
+CASE0931;Silverstone SETA A2;197.99;ATX Mid Tower;ATX;11
+CASE0932;Silverstone Sugo 16;100.1;Mini ITX Tower;MiniITX;1
+CASE0933;Geometric Future Model 5 Fanless;119.9;ATX Mid Tower;ATX;2
+CASE0934;Thermaltake View 300 MX;228.75;ATX Mid Tower;ATX;2
+CASE0935;Cougar DarkBlader X5 RGB;333.94;ATX Mid Tower;ATX;2
+CASE0936;Cougar Gemini S;119.94;ATX Mid Tower;ATX;2
+CASE0937;Chieftec BX-10B-M-OP;94.24;MicroATX Mid Tower;MicroATX;1
+CASE0938;Silverstone TJ04B-E;241.07;ATX Mid Tower;ATX;9
+CASE0939;Thermaltake CTE E550;169.95;ATX Mid Tower;ATX;3
+CASE0940;Silverstone KL07B-E;148.08;ATX Mid Tower;ATX;3
+CASE0941;Silverstone RVZ03W-ARGB;139.43;Mini ITX Desktop;MiniITX;0
+CASE0942;Silverstone FARA 312Z;88.86;MicroATX Mini Tower;MicroATX;2
+CASE0943;Lian Li LANCOOL 205 Mesh;239.95;ATX Mid Tower;ATX;2
+CASE0944;GameMax Abyss TR;112.99;ATX Mid Tower;ATX;3
+CASE0945;Thermaltake Ceres 350 MX;139.99;ATX Mid Tower;ATX;1
+CASE0946;Apevia Destiny Pro;81.99;ATX Mid Tower;ATX;2
+CASE0947;In Win F5;169;ATX Full Tower;ATX;2
+CASE0948;Silverstone SETA H1;193.04;ATX Mid Tower;ATX;2
+CASE0949;Azza Hive 450;79.98;ATX Mid Tower;ATX;2
+CASE0950;SHARKOON Rebel C50 RGB;480.24;ATX Mid Tower;ATX;3
+CASE0951;Thermaltake Ceres 350 MX;139.99;ATX Mid Tower;ATX;1
+CASE0952;RAIJINTEK OPHION M EVO TGS;69.9;MicroATX Mid Tower;MicroATX;3
+CASE0953;Chieftec UE-02B;119.1;MicroATX Mini Tower;MicroATX;1
+CASE0954;Thermaltake CTE E600;129.99;ATX Mid Tower;ATX;2
+CASE0955;Thermaltake CTE E660 MX;184.98;ATX Mid Tower;ATX;3
+CASE0956;Silverstone Lucid LD03;149.81;Mini ITX Tower;MiniITX;1
+CASE0957;Silverstone FARA R1 PRO;94.99;ATX Mid Tower;ATX;1
+CASE0958;Geometric Future Model 5 Fanless;119.9;ATX Mid Tower;ATX;2
+CASE0959;Thermaltake H550 TG ARGB;234.64;ATX Mid Tower;ATX;2
+CASE0960;Thermaltake Divider 300 TG Air Snow;119.99;ATX Mid Tower;ATX;2
+CASE0961;Thermaltake CTE E600;145.94;ATX Mid Tower;ATX;2
+CASE0962;Montech SKY ONE LITE;134.96;ATX Mid Tower;ATX;2
+CASE0963;Thermaltake Divider 300 ARGB Triangular;154.98;ATX Mid Tower;ATX;2
+CASE0964;Geometric Future Model 2 The ARK;169.9;MicroATX Mini Tower;MicroATX;1
+CASE0965;Thermaltake H700 TG;94.98;ATX Mid Tower;ATX;2
+CASE0966;Azza Regis;399.99;ATX Mid Tower;ATX;1
+CASE0967;Silverstone Lucid LD03-AF;157.51;Mini ITX Tower;MiniITX;1
+CASE0968;Silverstone SG12B-V2;184.53;MicroATX Mini Tower;MicroATX;3
+CASE0969;SHARKOON VS8 RGB;345.69;ATX Mid Tower;ATX;2
+CASE0970;Azza Eclipse 440;79.98;ATX Mid Tower;ATX;2
+CASE0971;In Win 904;69.98;ATX Mid Tower;ATX;3
+CASE0972;Geometric Future Model 5 Vent Fanless;109.9;ATX Mid Tower;ATX;2
+CASE0973;Geometric Future Model 5 Fanless;109.9;ATX Mid Tower;ATX;2
+CASE0974;Silverstone ALTA F1;299.55;ATX Mid Tower;ATX;2
+CASE0975;Azza Chroma 410;120;ATX Mid Tower;ATX;2
+CASE0976;Silverstone FTZ01;181.99;Mini ITX Desktop;MiniITX;1
+CASE0977;ADATA XPG Battlecruiser II;179.99;ATX Mid Tower;ATX;5
+CASE0978;In Win ModFree Base;179;ATX Full Tower;ATX;1
+CASE0979;GAMDIAS NESO P1;149.99;ATX Full Tower;ATX;5
+CASE0980;Azza Octane A;99.99;ATX Mid Tower;ATX;2
+CASE0981;Silverstone FTZ01-E;200.69;Mini ITX Desktop;MiniITX;0
+CASE0982;RAIJINTEK OPHION M EVO ALS;69.9;MicroATX Mid Tower;MicroATX;3
+CASE0983;Geometric Future Model 2 The ARK;99.9;MicroATX Mini Tower;MicroATX;1
+CASE0984;iStarUSA S-917;211.96;Mini ITX Tower;MiniITX;0
+CASE0985;Silverstone FARA R1 PRO;108.86;ATX Mid Tower;ATX;1
+CASE0986;Cougar DarkBlader X5;177.76;ATX Mid Tower;ATX;2
+CASE0987;Silverstone SETA A1;144.47;ATX Mid Tower;ATX;2
+CASE0988;Geometric Future Model 5 Vent;159.9;ATX Mid Tower;ATX;2
+CASE0989;Thermaltake View 300 MX Snow TG ARGB;144.98;ATX Mid Tower;ATX;2
+CASE0990;Cougar DarkBlader X5;177.76;ATX Mid Tower;ATX;2
+CASE0991;Silverstone RV05B;116.35;ATX Mid Tower;ATX;2
+CASE0992;Antec VSK10;295.77;MicroATX Mid Tower;MicroATX;2
+CASE0993;Silverstone SETA A1;139.46;ATX Mid Tower;ATX;2
+CASE0994;Thermaltake Divider 500 TG ARGB Air Snow;159.99;ATX Mid Tower;ATX;2
+CASE0995;Thermaltake Divider 500 TG ARGB;164.98;ATX Mid Tower;ATX;2
+CASE0996;Geometric Future Model 5 Vent Fanless;109.9;ATX Mid Tower;ATX;2
+CASE0997;Silverstone ALTA F1;290.88;ATX Mid Tower;ATX;2
+CASE0998;Silverstone PM02-G;156.41;ATX Mid Tower;ATX;3
+CASE0999;Thermaltake Divider 300 TG Air;124.98;ATX Mid Tower;ATX;2
+CASE1000;RAIJINTEK STYX;89.99;MicroATX Mini Tower;MicroATX;3
+CASE1001;Asus A23 PLUS;129;MicroATX Mid Tower;MicroATX;2
+CASE1002;RAIJINTEK Silenos Pro;207.78;ATX Mid Tower;ATX;2
+CASE1003;Silverstone CS383;379.99;ATX Full Tower;ATX;1
+CASE1004;Aerocool Menace Saturn FRGB;145;ATX Mid Tower;ATX;2
+CASE1005;In Win EFS712;109.99;MicroATX Mini Tower;MicroATX;3
+CASE1006;Geometric Future Model 8;151.88;ATX Mid Tower;ATX;3
+CASE1007;Silverstone SG04B-F;155.51;MicroATX Mini Tower;MicroATX;2
+CASE1008;Thermaltake Divider 500 TG ARGB Air;164.98;ATX Mid Tower;ATX;2
+CASE1009;GameMax Vega;97.99;ATX Mid Tower;ATX;3
+CASE1010;Silverstone CS01-HS;180.49;Mini ITX Tower;MiniITX;0
+CASE1011;In Win EM048;351.24;MicroATX Mini Tower;MicroATX;1
+CASE1012;Thermaltake Commander C34 TG Snow ARGB;74.96;ATX Mid Tower;ATX;3
+CASE1013;BitFenix Colossus Micro;230;MicroATX Mid Tower;MicroATX;4
+CASE1014;Thermaltake Divider 550 TG Ultra;204.98;ATX Mid Tower;ATX;2
+CASE1015;Thermaltake Divider 500 TG ARGB Snow;174.96;ATX Mid Tower;ATX;2
+CASE1016;Silverstone CS01;148.72;Mini ITX Tower;MiniITX;2
+CASE1017;Cougar MX660-T RGB;240.25;ATX Mid Tower;ATX;2
